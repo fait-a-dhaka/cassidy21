@@ -1,0 +1,1516 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4A0E1E">
+<meta name="description" content="Cassidy — Le Numéro 21. Un magazine d’anniversaire unique, fait main pour les 21 ans de Cassidy, de Dhaka à Besançon.">
+<title>Cassidy — Le Numéro 21 · 22.12.2026</title>
+<!-- Link preview (WhatsApp, Instagram, Messenger). -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Cassidy — Le Numéro 21">
+<meta property="og:title" content="Cassidy — Le Numéro 21">
+<meta property="og:description" content="Un magazine fait main, rien que pour toi. À ouvrir le 22.12.2026.">
+<meta property="og:url" content="https://fait-a-dhaka.github.io/cassidy21/">
+<meta property="og:image" content="https://fait-a-dhaka.github.io/cassidy21/apercu.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Couverture du magazine « Cassidy — Le Numéro 21 » avec un bouquet de pivoines">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234A0E1E'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-style='italic' text-anchor='middle' fill='%23E8A5B2'%3E21%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#6B1D2F;--deep:#4A0E1E;--night:#2E0912;--cream:#FAF6F2;--paper:#FFFDF9;
+  --pink:#E8A5B2;--pink2:#F4CDD5;--lilac:#E9C6E0;--gold:#C8A97E;--gold2:#E4CFAF;
+  --ink:#2B2627;--muted:#6F6264;--mat:#3F6B4F;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --hand:"Caveat","Bradley Hand","Segoe Print",cursive;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--deep)}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+[hidden]{display:none!important}
+svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--pink);outline-offset:4px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.grain{position:fixed;inset:0;z-index:95;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mat-bg{background-color:var(--mat);background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.17) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.17) 1px,transparent 1px);background-size:22px 22px,22px 22px,110px 110px,110px 110px}
+
+/* ---------- ENVELOPPE ---------- */
+#gate{position:fixed;inset:0;z-index:100;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;padding:max(1rem,env(safe-area-inset-top)) 1rem max(1rem,env(safe-area-inset-bottom));color:var(--paper);text-align:center;background-color:var(--mat);
+  background-image:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 35%,rgba(0,0,0,.4) 100%),linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.17) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.17) 1px,transparent 1px);
+  background-size:100% 100%,22px 22px,22px 22px,110px 110px,110px 110px;transition:opacity .9s ease,visibility .9s ease}
+#gate.opening-now .gate-kicker,#gate.opening-now .gate-to,#gate.opening-now .gate-prompt{opacity:0;transition:opacity .4s ease}
+#gate.gone{opacity:0;visibility:hidden;pointer-events:none}
+.gate-inner{margin:auto;width:100%;max-width:480px;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}
+.gate-kicker{font:600 clamp(1.35rem,4.5vw,1.7rem)/1.1 var(--hand);color:var(--gold2);margin:0}
+.ruler{position:absolute;left:-40px;bottom:7%;width:min(75vw,560px);height:36px;transform:rotate(-7deg);border-radius:2px;box-shadow:0 8px 16px rgba(0,0,0,.3);opacity:.85;pointer-events:none;
+  background:repeating-linear-gradient(90deg,rgba(40,40,40,.6) 0 1px,transparent 1px 10px) top left/100% 9px no-repeat,repeating-linear-gradient(90deg,rgba(40,40,40,.6) 0 1px,transparent 1px 50px) top left/100% 16px no-repeat,linear-gradient(180deg,#e6e9eb,#b3b9be)}
+.gate-flower{position:absolute;width:clamp(90px,18vw,160px);opacity:.5;pointer-events:none}
+.gate-flower.a{top:3%;right:-20px;transform:rotate(20deg)}
+.gate-flower.b{top:40%;left:-30px;transform:rotate(-30deg)}
+.countdown{position:relative;margin:1.5rem auto .2rem;background:var(--paper);color:var(--deep);padding:1rem 1.1rem .8rem;transform:rotate(-1.5deg);box-shadow:0 10px 24px rgba(0,0,0,.3);width:min(100%,330px)}
+.countdown::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:22px;margin-left:-42px;background:rgba(232,165,178,.75);transform:rotate(3deg)}
+.cd-label{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--wine)}
+.cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:.55rem 0 .3rem}
+.cd-cell{border:1px solid rgba(107,29,47,.18);padding:.4rem 0 .3rem;background:#fbf4ef}
+.cd-num{display:block;font:600 clamp(1.5rem,7vw,2rem)/1 var(--serif);font-variant-numeric:tabular-nums}
+.cd-num.tick{animation:tick .35s var(--ease)}
+.cd-unit{display:block;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:.25rem}
+.cd-tz{font:500 1.05rem var(--hand);color:var(--muted)}
+.countdown{max-height:240px;transition:opacity .5s ease,max-height .9s var(--ease),margin .9s var(--ease),padding .9s var(--ease),visibility .9s}
+#gate:not(.is-locked) .countdown{opacity:0;visibility:hidden;max-height:0;margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0;overflow:hidden}
+#gate.init .countdown{transition:none}
+@media(min-width:700px){.ruler{width:min(560px,calc(50vw - 230px))}}
+@media(max-width:699px) and (max-height:780px){.ruler{display:none}}
+.envelope{position:relative;width:min(86vw,420px);aspect-ratio:3/2;margin:clamp(2.6rem,7vh,3.6rem) auto 1rem;perspective:1100px;filter:drop-shadow(0 18px 22px rgba(10,25,15,.45))}
+.env-back{position:absolute;inset:0;border-radius:6px;background:linear-gradient(160deg,#6d1e33,#521323)}
+.env-letter{position:absolute;left:7%;right:7%;bottom:5%;height:84%;z-index:2;background:var(--paper);color:var(--deep);border-radius:3px;box-shadow:0 2px 8px rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;gap:.25rem;padding:3.5% 6% 0;transform:translateY(-26%);transition:transform 1.1s var(--ease) .5s}
+.mini-mast{font:800 clamp(1.05rem,4.6vw,1.45rem)/1 var(--serif);letter-spacing:.14em}
+.mini-issue{font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.mini-rule{width:40px;height:1px;background:var(--gold);margin:.3rem 0}
+.mini-title{font:italic 500 clamp(1.05rem,4.4vw,1.45rem)/1.1 var(--serif);color:var(--wine)}
+.env-flap{position:absolute;left:0;right:0;top:0;height:60%;z-index:4;background:linear-gradient(175deg,#8d2b45,#6B1D2F 70%);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform .8s var(--ease) .1s,z-index 0s linear .5s;border-radius:6px 6px 0 0}
+.env-front{position:absolute;inset:0;z-index:3;border-radius:6px;background:linear-gradient(15deg,#5a1426,#7a253c);clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%)}
+.envelope.opening .env-flap{transform:rotateX(180deg);z-index:1}
+.envelope.opening .env-letter{transform:translateY(-72%)}
+.env-address{position:absolute;left:7%;bottom:7%;z-index:5;text-align:left;font:600 clamp(.95rem,3.4vw,1.2rem)/1.1 var(--hand);color:#f2cdd3;opacity:.9;pointer-events:none}
+.env-address small{display:block;font-size:.85em;opacity:.8}
+.env-postmark{position:absolute;right:5%;bottom:7%;width:clamp(58px,16vw,76px);z-index:5;transform:rotate(-14deg);opacity:.8;pointer-events:none;color:#f2cdd3}
+.seal{position:absolute;left:50%;top:60%;width:84px;height:84px;margin:-42px 0 0 -42px;z-index:6;border:0;padding:0;background:none;border-radius:50%;filter:drop-shadow(0 4px 8px rgba(0,0,0,.45));transition:transform .3s var(--ease)}
+.seal::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.5px solid rgba(244,205,213,.75);animation:ring 2.2s ease-out infinite}
+.is-locked .seal::before,.opening .seal::before{display:none}
+.seal-half{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ad3753,#7a1e33 55%,#4d0f1e);display:grid;place-items:center;font:italic 700 1.9rem/1 var(--serif);color:#f3c1c8;transition:transform .7s var(--ease),opacity .7s ease}
+.seal-half::after{content:"";position:absolute;inset:8px;border-radius:50%;border:1.5px dashed rgba(243,193,200,.5)}
+.seal-half.l{clip-path:polygon(0 0,54% 0,46% 35%,56% 60%,44% 100%,0 100%)}
+.seal-half.r{clip-path:polygon(54% 0,100% 0,100% 100%,44% 100%,56% 60%,46% 35%)}
+.opening .seal-half.l{transform:translate(-28px,16px) rotate(-30deg);opacity:0}
+.opening .seal-half.r{transform:translate(28px,16px) rotate(30deg);opacity:0}
+.seal-lock{position:absolute;right:-6px;bottom:-6px;width:30px;height:30px;border-radius:50%;background:var(--paper);color:var(--wine);display:none;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.seal-lock svg{width:15px;height:15px}
+.is-locked .seal-lock{display:grid}
+.seal.wiggle{animation:wiggle .5s ease}
+.gate-to{font:500 clamp(1.15rem,4vw,1.4rem)/1.2 var(--serif);letter-spacing:.05em;margin:.4rem 0 .3rem}
+.gate-prompt{font-size:.74rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--paper);margin:0;text-shadow:0 1px 6px rgba(0,0,0,.45);animation:softpulse 2.2s ease-in-out infinite}
+.gate-sound{font:600 1.1rem/1.2 var(--hand);color:var(--gold2);margin:.5rem 0 0}
+#gate.is-locked .gate-sound{display:none}
+#gate.opening-now .gate-sound{opacity:0;transition:opacity .4s ease}
+#toast{position:fixed;left:50%;bottom:calc(1.4rem + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:120;background:var(--paper);color:var(--deep);padding:.75rem 1.15rem;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-weight:600;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease);width:max-content;max-width:calc(100% - 2rem);text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:110}
+
+/* ---------- GÉNÉRIQUE ---------- */
+.sec{position:relative;overflow:hidden;padding:clamp(4.5rem,11vw,8.5rem) clamp(1.15rem,5vw,4rem)}
+.wrap{max-width:1160px;margin:0 auto;position:relative}
+.folio{display:flex;justify-content:space-between;gap:1rem;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold);border-top:1px solid currentColor;padding-top:.6rem}
+.folio span:last-child{white-space:nowrap}
+.sec-head{max-width:760px;margin:0 0 clamp(2.2rem,5vw,3.8rem)}
+.sec-head h2{font:500 clamp(2.5rem,7vw,5.4rem)/.94 var(--serif);letter-spacing:-.025em;color:var(--deep);margin:.9rem 0 1rem}
+.sec-head h2 em{font-style:italic;color:var(--wine)}
+.lede{margin:0;max-width:54ch;color:var(--muted);font-size:clamp(.98rem,1.6vw,1.08rem)}
+.on-dark .sec-head h2{color:var(--paper)}
+.on-dark .sec-head h2 em{color:var(--pink)}
+.on-dark .lede{color:rgba(255,253,249,.8)}
+.on-dark .folio{color:var(--gold2)}
+@media(min-width:1000px){
+  .sec-head{display:grid;grid-template-columns:1.3fr 1fr;column-gap:3.5rem;align-items:end;max-width:none}
+  .sec-head .folio{grid-column:1/-1}
+  .sec-head h2{margin-bottom:0}
+  .sec-head .lede{padding-bottom:.6rem}
+}
+.sec-head.center{display:block;text-align:center;margin-left:auto;margin-right:auto;max-width:760px}
+.sec-head.center .lede{margin:0 auto}
+.btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.75rem 1.2rem;border:1px solid var(--wine);background:transparent;color:var(--deep);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;border-radius:999px;transition:background .25s,color .25s,transform .2s}
+.btn:active{transform:scale(.97)}
+.btn.solid{background:var(--wine);color:var(--paper)}
+.btn.light{border-color:var(--gold2);color:var(--paper)}
+.btn.pink{background:var(--pink);border-color:var(--pink);color:var(--deep)}
+@media(hover:hover){
+  .btn:hover{background:var(--wine);color:var(--paper)}
+  .btn.solid:hover{background:var(--deep)}
+  .btn.light:hover{background:rgba(255,253,249,.12)}
+  .btn.pink:hover{background:var(--pink2)}
+  .seal:hover{transform:scale(1.06)}
+}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.tape{position:absolute;top:-12px;left:50%;width:96px;height:26px;margin-left:-48px;background:rgba(232,165,178,.6);transform:rotate(-3deg);z-index:3;box-shadow:0 1px 3px rgba(0,0,0,.12);clip-path:polygon(3% 0,97% 0,100% 20%,97% 45%,100% 70%,97% 100%,3% 100%,0 75%,3% 50%,0 25%)}
+.tape.gold{background:rgba(228,207,175,.75)}
+
+/* ---------- COUVERTURE ---------- */
+#cover{position:relative;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;color:var(--paper);padding:max(1.2rem,env(safe-area-inset-top)) clamp(1.1rem,4vw,3rem) 1.6rem;background:radial-gradient(ellipse at 50% 38%,#7c2a42 0,#4A0E1E 58%,#2E0912 100%)}
+#cover:focus{outline:none}
+#cover::before{content:"";position:absolute;inset:10px;border:1px solid rgba(200,169,126,.35);pointer-events:none}
+.cover-top{position:relative;z-index:2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.3rem 1rem;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);border-bottom:1px solid rgba(200,169,126,.4);padding:.7rem 0 .6rem}
+.masthead{position:relative;z-index:1;margin:.15em 0 0;text-align:center;font:800 clamp(3.2rem,18vw,13rem)/.82 var(--serif);letter-spacing:-.035em;color:var(--cream)}
+.cover-grid{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"art art" "l r";gap:1.2rem 1rem;align-items:center;margin-top:clamp(-5rem,-7vw,-1.6rem)}
+.cover-art{grid-area:art;position:relative}
+.cover-art #coverSvg{width:min(100%,440px,58svh);height:auto;margin:0 auto}
+.cl-left{grid-area:l}.cl-right{grid-area:r}
+.coverlines{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.coverlines a{display:block;text-decoration:none}
+.cl-big{display:block;font:italic 600 clamp(1.1rem,2.3vw,1.7rem)/1.05 var(--serif);color:var(--pink)}
+.cl-small{display:block;font-size:.68rem;letter-spacing:.06em;color:#e8d2d3;margin-top:.3rem}
+.cover-teddy{position:absolute;right:0;bottom:4%;width:clamp(64px,13vw,108px);text-align:center}
+.cover-teddy svg{width:100%;height:auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.3))}
+.bubble{display:block;font:600 clamp(.9rem,2.4vw,1.1rem)/1 var(--hand);color:var(--gold2);margin-top:.2rem;transform:rotate(-4deg)}
+.cover-head{position:relative;z-index:2;text-align:center;margin-top:1.6rem}
+.cover-head .kick{font:600 1.35rem var(--hand);color:var(--gold2)}
+.cover-head h1{font:500 clamp(2.1rem,6.4vw,4.4rem)/1 var(--serif);letter-spacing:-.02em;margin:.2rem 0 .6rem}
+.cover-head h1 em{color:var(--pink)}
+.cover-meta{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:#e3c8c8}
+.cover-foot{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-top:1.6rem;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.barcode{background:var(--paper);padding:5px 6px 3px;color:var(--ink);text-align:center;font:600 .5rem/1.2 var(--sans);letter-spacing:.12em}
+.barcode svg{width:86px;height:28px}
+.scroll-cue{text-decoration:none;animation:pulse 2.4s ease-in-out infinite;padding:.6rem 0}
+@media(min-width:900px){
+  .cover-grid{grid-template-columns:1fr 1.35fr 1fr;grid-template-areas:"l art r"}
+  .cl-right{text-align:right}
+}
+@media(max-width:520px){.hide-sm{display:none}}
+@media(max-width:899px){.cover-art #coverSvg{width:min(80%,440px,58svh);margin:0 auto 0 0}.cover-teddy{bottom:10%}}
+@media(max-width:899px){.cover-foot{padding-right:72px}}
+
+/* ---------- CARNET ---------- */
+#carnet{color:var(--paper)}
+.sheets{display:grid;gap:clamp(2.4rem,4vw,2.8rem);grid-template-columns:1fr;max-width:460px;margin:0 auto}
+@media(min-width:860px){.sheets{grid-template-columns:repeat(3,1fr);max-width:none}.sheet-wrap:nth-child(2){margin-top:2.6rem}}
+.sheet-wrap{position:relative;transform:rotate(var(--rot,0deg))}
+.sheet-wrap:nth-child(1){--rot:-1.6deg}.sheet-wrap:nth-child(2){--rot:1.2deg}.sheet-wrap:nth-child(3){--rot:-.8deg}
+.flip{perspective:1200px;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
+.flip:focus-visible .face{box-shadow:0 0 0 3px var(--pink),0 14px 30px rgba(0,0,0,.25)}
+.flip-inner{position:relative;width:100%;height:100%;transition:transform .8s var(--ease);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+.flip.flipped .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden}
+.face.front{transform:rotateY(0deg)}
+.face.back{transform:rotateY(180deg)}
+.sheet{height:430px}
+.sheet .face{box-shadow:0 14px 30px rgba(0,0,0,.28);padding:1.4rem 1.3rem 1.2rem;display:flex;flex-direction:column}
+.sheet .front{background-color:var(--paper);color:var(--ink);background-image:linear-gradient(rgba(107,29,47,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(107,29,47,.06) 1px,transparent 1px);background-size:16px 16px}
+.sheet-top{display:flex;justify-content:space-between;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--gold);border-bottom:1px solid rgba(107,29,47,.15);padding-bottom:.5rem}
+.draw{flex:1 1 auto;width:100%;height:100%;min-height:0;margin:.6rem 0 .3rem}
+.anno{font-family:var(--hand);font-size:17px;font-weight:600;fill:var(--wine)}
+.sheet h3{font:500 clamp(1.7rem,3vw,2rem)/1 var(--serif);color:var(--deep);margin:.2rem 0 .5rem}
+.hint{font:600 1.1rem/1 var(--hand);color:var(--wine)}
+.sheet .back{background:var(--deep);color:var(--paper);justify-content:center;gap:.85rem}
+.sheet .back .sheet-top{color:var(--gold2);border-color:rgba(228,207,175,.25)}
+.sheet .back h3{color:var(--pink);font-style:italic;margin:.4rem 0 0}
+.sheet .back p{margin:0;font:400 1.02rem/1.6 var(--serif);color:rgba(255,253,249,.9)}
+.sheet .back .sign{font:600 1.25rem/1 var(--hand);color:var(--gold2)}
+.sheet .back .hint{color:var(--gold2);font-size:1rem;margin-top:auto}
+
+/* ---------- ATELIER ---------- */
+#atelier{background:var(--cream)}
+.atelier-grid{display:grid;gap:2rem;align-items:center}
+@media(min-width:900px){.atelier-grid{grid-template-columns:1.1fr .9fr;gap:3.5rem}}
+.stage-card{position:relative;background:#F3E9E1;border:1px solid #E6D6CA;padding:1rem;overflow:hidden}
+.stage-card::before{content:"";position:absolute;width:72%;aspect-ratio:1;left:14%;top:8%;border:1px solid #DCC8BA;border-radius:50%}
+#stage{position:relative;width:100%;max-width:460px;height:auto;margin:0 auto;overflow:visible}
+.stem{cursor:pointer;transform-box:view-box;animation:grow .65s var(--ease) both;outline:none}
+.stem.grown{animation:none}
+.stem.grown.sway{animation:sway .9s ease-in-out}
+.stem:focus-visible{filter:drop-shadow(0 0 4px #6B1D2F)}
+.controls h3{font:500 clamp(1.8rem,3.5vw,2.4rem)/1 var(--serif);color:var(--deep);margin:.4rem 0 .6rem}
+.controls p{margin:0;color:var(--muted)}
+.eyebrow{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.flower-btns{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1.3rem 0 .9rem}
+.fbtn{min-height:54px;display:flex;align-items:center;gap:.6rem;padding:.55rem .75rem;border:1px solid rgba(107,29,47,.28);background:var(--paper);text-align:left;font-size:.86rem;font-weight:600;color:var(--deep);border-radius:4px;transition:transform .2s,border-color .2s,background .2s}
+.fbtn:active{transform:scale(.97)}
+@media(hover:hover){.fbtn:hover{border-color:var(--wine);background:#fff;transform:translateY(-2px)}}
+.fbtn .ico{width:32px;height:32px;flex:none}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.count{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-left:auto}
+.note-box{position:relative;margin:.4rem auto 0;max-width:460px;background:var(--paper);border-left:3px solid var(--pink);padding:.7rem .9rem;font:italic 1.08rem/1.5 var(--serif);color:var(--wine);min-height:5.4em;box-shadow:0 6px 14px rgba(74,14,30,.08)}
+.note-box.pop{animation:notePop .45s var(--ease)}
+@keyframes notePop{from{opacity:.3;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:640px){
+  #atelier .atelier-grid{gap:1.2rem}
+  #atelier .stage-card{padding:.6rem .6rem .8rem}
+  #stage{max-height:44svh;width:auto;max-width:100%}
+  .note-box{font-size:.98rem;min-height:6.2em}
+  .controls h3,.controls>p{display:none}
+  .flower-btns{grid-template-columns:repeat(4,1fr);gap:.4rem;margin:.2rem 0 .8rem}
+  .fbtn{flex-direction:column;justify-content:center;gap:.25rem;padding:.45rem .2rem;min-height:74px;text-align:center;font-size:.68rem;line-height:1.15}
+  .fbtn .ico{width:28px;height:28px}
+}
+
+/* ---------- CLUB DU 22 ---------- */
+#club{background:#F3E8E4}
+.club-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,5vw,3.5rem);max-width:720px;margin:2.5rem auto 0;align-items:start}
+.cal{position:relative;background:var(--paper);border-radius:4px;box-shadow:0 16px 34px rgba(74,14,30,.14);text-align:center;overflow:hidden;transform:rotate(var(--rot,0deg))}
+.cal:nth-of-type(1){--rot:-3deg}.cal:nth-of-type(2){--rot:2.5deg;margin-top:1.8rem}
+.cal-top{position:relative;background:var(--wine);color:var(--paper);padding:1.1rem .5rem .7rem;font-size:clamp(.66rem,2.2vw,.82rem);letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.cal-top::before{content:"";position:absolute;top:6px;left:50%;width:60%;height:6px;transform:translateX(-50%);background:radial-gradient(circle,#F3E8E4 2.5px,transparent 3px) 0 0/16.66% 100% repeat-x}
+.cal-day{position:relative;font:700 clamp(4rem,15vw,7.5rem)/1 var(--serif);color:var(--deep);padding:1.1rem 0 .5rem}
+.cal-day svg{position:absolute;left:8%;top:6%;width:84%;height:88%;overflow:visible}
+.cal-day path{stroke-dasharray:1;stroke-dashoffset:1}
+.club-grid.in .cal-day path{transition:stroke-dashoffset 1.4s var(--ease) .5s;stroke-dashoffset:0}
+.cal:nth-of-type(2) .cal-day path{transition-delay:1.1s!important}
+.cal-who{font:600 clamp(1.3rem,4vw,1.6rem)/1 var(--hand);color:var(--wine)}
+.cal-city{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding:.3rem 0 1.1rem}
+.club-postmark{position:absolute;left:50%;top:-34px;width:clamp(70px,16vw,96px);transform:translateX(-50%) rotate(-12deg);z-index:2;color:var(--wine);opacity:.8;pointer-events:none}
+.next{display:flex;align-items:center;gap:1rem;max-width:640px;margin:3rem auto 0;background:var(--paper);border:1px dashed rgba(107,29,47,.45);padding:1rem 1.2rem}
+.next svg{width:40px;height:44px;flex:none}
+.next p{margin:0;font:italic 1.12rem/1.45 var(--serif);color:var(--deep)}
+.next small{display:block;font:700 .6rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-style:normal;margin-bottom:.2rem}
+
+/* ---------- AUDIT ---------- */
+#audit{background:var(--cream)}
+.patches{display:grid;gap:1.4rem;grid-template-columns:1fr;max-width:420px;margin:0 auto}
+@media(min-width:860px){.patches{grid-template-columns:repeat(3,1fr);max-width:none}}
+.patch-card{height:440px}
+.patch-face{background:#F6EEE8;border:1px solid rgba(107,29,47,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;padding:1.5rem;text-align:center}
+.patch{--c:#E8A5B2;--st:rgba(107,29,47,.45);position:relative;width:min(200px,62%);aspect-ratio:1;border-radius:50%;background:var(--c);display:grid;place-items:center;box-shadow:0 0 0 6px #F6EEE8,0 0 0 8px var(--c),0 14px 26px rgba(74,14,30,.22);margin-bottom:.9rem;transition:transform .3s var(--ease)}
+.patch::after{content:"";position:absolute;inset:8px;border-radius:50%;border:2px dashed var(--st)}
+.patch svg{width:74%;height:74%}
+.patch.p-camel{--c:#6B1D2F;--st:rgba(244,205,213,.6)}
+.patch.p-squirrel{--c:#E9C6E0}
+@media(hover:hover){.patch-card:hover .patch{transform:scale(1.04) rotate(-3deg)}}
+.patch-name{font:500 2rem/1 var(--serif);color:var(--deep)}
+.patch-sub{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.patch-card .hint{margin-top:.6rem}
+.cert{background:var(--paper);border:1px solid var(--gold);padding:1.6rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;text-align:center}
+.cert::before{content:"";position:absolute;inset:7px;border:3px double rgba(200,169,126,.6);pointer-events:none}
+.cert-top{font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.cert h3{font:600 1.6rem/1 var(--serif);color:var(--deep);margin:.1rem 0 0}
+.cert-animal{font:italic 500 1.1rem var(--serif);color:var(--wine)}
+.cert p{margin:.2rem 0 0;font:italic 1rem/1.5 var(--serif);color:#4a3d3f}
+.cert .cert-ps{font:600 1.08rem/1.25 var(--hand);font-style:normal;color:var(--wine);background:#EEF4F8;border-radius:6px;padding:.45rem .6rem;display:flex;gap:.45rem;align-items:center;text-align:left;margin:.3rem 0 0}
+.cert-ps svg{width:22px;height:22px;flex:none}
+.cert-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.cert-sign{display:flex;align-items:center;gap:.4rem;font:600 1rem/1.05 var(--hand);color:var(--muted);text-align:left}
+.cert-sign svg{width:34px;height:38px;flex:none}
+.stamp{font:800 .85rem/1 var(--sans);letter-spacing:.16em;color:var(--wine);border:2.5px solid var(--wine);padding:.5rem .6rem;border-radius:4px;opacity:0;transform:rotate(-12deg)}
+.flipped .stamp{animation:stamp .5s .6s cubic-bezier(.3,1.6,.5,1) forwards}
+
+/* ---------- VŒU ---------- */
+#voeu{background:radial-gradient(ellipse at 50% 40%,#5a1628 0,#3a0b17 55%,#24060e 100%);color:var(--paper)}
+.cake-wrap{display:grid;justify-items:center}
+#cake{width:min(440px,94%);height:auto;overflow:visible}
+.candle{cursor:pointer}
+.fire{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .9s ease-in-out infinite alternate}
+.flame{transition:opacity .35s ease}
+.out .flame{opacity:0}
+.smoke{opacity:0;stroke-dasharray:60;stroke-dashoffset:60}
+.out .smoke{animation:smoke 1.8s ease-out forwards}
+.cake-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.2rem}
+.btn.live{animation:breathe 1.2s ease-in-out infinite}
+.mic-status{min-height:1.6em;font:600 1.2rem/1.3 var(--hand);color:var(--gold2);text-align:center;margin:.8rem 0 0}
+.wish{max-width:600px;margin:1.4rem auto 0;background:var(--paper);color:var(--wine);padding:1.4rem 1.5rem;border:1px solid var(--pink);font:italic 1.15rem/1.6 var(--serif);text-align:center;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease),visibility .7s}
+.wish.show{opacity:1;visibility:visible;transform:none}
+.wish strong{display:block;font:700 1.7rem/1 var(--hand);font-style:normal;margin-bottom:.5rem}
+
+/* ---------- LETTRE ---------- */
+#lettre{background:#EFE4DD}
+.letter{position:relative;max-width:780px;margin:0 auto;background:var(--paper);padding:clamp(2.2rem,7vw,4.5rem) clamp(1.4rem,7vw,4.5rem);box-shadow:0 24px 60px rgba(74,14,30,.14);transform:rotate(-.5deg)}
+.letter .tape.l{left:14%;margin:0;transform:rotate(-6deg)}
+.letter .tape.r{left:auto;right:12%;margin:0;transform:rotate(5deg)}
+.letter .letter-date{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 1.4rem}
+.letter .letter-greet{font:700 clamp(2.2rem,6vw,3rem)/1 var(--hand);color:var(--wine);margin:0 0 1.4rem}
+.letter p{font:400 clamp(1.05rem,2vw,1.18rem)/1.85 var(--serif);color:#4a3d3f;margin:0 0 1.1rem}
+.letter p em{color:var(--wine)}
+.letter-sign{font:700 clamp(2.2rem,6vw,3rem)/1 var(--hand)!important;color:var(--wine)!important;margin-top:1.8rem!important}
+.letter-foot{border-top:1px solid rgba(200,169,126,.5);margin-top:2rem;padding-top:1.2rem;font:italic 1.12rem/1.5 var(--serif);color:var(--wine);text-align:center}
+.sign-row{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-top:1.8rem}
+.sign-row .letter-sign{margin:0!important}
+.letter-teddy{width:clamp(58px,10vw,84px);flex:none;transform:rotate(6deg)}
+.letter-actions{text-align:center;margin-top:2.4rem}
+.letter-actions small{display:block;margin-top:.6rem;color:var(--muted);font-size:.8rem}
+
+.foot{background:var(--deep);color:rgba(255,253,249,.7);text-align:center;padding:3rem 1.2rem calc(5.5rem + env(safe-area-inset-bottom));font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;line-height:2}
+.foot .btn{margin-bottom:1.2rem}
+/* ---------- BANDE-SON ---------- */
+.spin{transform-box:view-box;animation:spin 1.8s linear infinite;animation-play-state:paused}
+.is-playing .spin{animation-play-state:running}
+.deck-grid{display:grid;gap:2rem;align-items:center;max-width:980px;margin:0 auto}
+@media(min-width:860px){.deck-grid{grid-template-columns:1.15fr .85fr;gap:3.5rem}}
+.deck{position:relative;width:100%;max-width:520px;margin:0 auto;cursor:pointer;-webkit-tap-highlight-color:transparent;transform:rotate(-1deg);filter:drop-shadow(0 22px 26px rgba(10,25,15,.45));border:0;padding:0;background:none;display:block}
+.deck svg{width:100%;height:auto;overflow:visible}
+.deck:focus-visible{outline:2px solid var(--pink);outline-offset:6px;border-radius:18px}
+.arm{transform-box:view-box;transform-origin:355px 50px;transform:rotate(3deg);transition:transform .9s var(--ease)}
+.is-playing .arm{transform:rotate(32deg)}
+.deck-led{fill:#5a3a40;transition:fill .3s}
+.is-playing .deck-led{fill:#E8A5B2}
+.track{background:var(--paper);color:var(--ink);padding:1.4rem 1.3rem 1.2rem;position:relative;box-shadow:0 14px 30px rgba(0,0,0,.28);transform:rotate(1deg);max-width:420px;margin:0 auto;width:100%}
+.track .eyebrow{display:block}
+.track h3{font:500 clamp(1.9rem,4vw,2.4rem)/1 var(--serif);color:var(--deep);margin:.45rem 0 .2rem}
+.track-artist{font:italic 1.05rem var(--serif);color:var(--wine);margin:0}
+.track-bar{display:flex;align-items:center;gap:.7rem;margin:1.2rem 0 .3rem;font:600 .72rem var(--sans);letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums}
+.track-bar input{flex:1;min-width:0;accent-color:var(--wine);height:28px;margin:0;cursor:pointer}
+.track-row{display:flex;align-items:center;gap:.9rem;margin-top:.8rem}
+.play-btn{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:var(--wine);color:var(--paper);display:grid;place-items:center;padding:0;box-shadow:0 8px 18px rgba(107,29,47,.35);transition:transform .2s,background .25s}
+.play-btn:active{transform:scale(.94)}
+@media(hover:hover){.play-btn:hover{background:var(--deep)}}
+.play-btn svg{width:22px;height:22px}
+.play-btn .i-pause,.is-playing .play-btn .i-play{display:none}
+.is-playing .play-btn .i-pause{display:block}
+.track .hint{font-size:1.15rem}
+.playlist-link{display:flex;align-items:center;gap:.75rem;margin-top:1.1rem;padding:.75rem .9rem;border:1px dashed rgba(107,29,47,.45);text-decoration:none;color:var(--deep);transition:background .25s}
+@media(hover:hover){.playlist-link:hover{background:#F6EEE8}}
+.playlist-link svg{width:30px;height:30px;flex:none;color:var(--wine)}
+.playlist-link b{display:block;font:italic 600 1.02rem/1.2 var(--serif)}
+.playlist-link small{display:block;font-size:.72rem;letter-spacing:.04em;color:var(--muted);margin-top:.15rem}
+.eq{display:flex;gap:3px;align-items:flex-end;height:18px;margin-left:auto}
+.eq i{width:4px;height:5px;background:var(--pink);border-radius:1px}
+.is-playing .eq i{animation:eq .9s ease-in-out infinite alternate}
+.is-playing .eq i:nth-child(2){animation-delay:-.3s}.is-playing .eq i:nth-child(3){animation-delay:-.6s}.is-playing .eq i:nth-child(4){animation-delay:-.15s}
+.mini-disc{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:90;width:58px;height:58px;border-radius:50%;border:0;padding:0;background:none;box-shadow:0 10px 22px rgba(46,9,18,.45);-webkit-tap-highlight-color:transparent}
+.mini-disc svg{width:100%;height:100%;overflow:visible}
+.mini-disc{transition:opacity .35s ease,transform .35s var(--ease)}
+.mini-disc.away{opacity:0;transform:scale(.6);pointer-events:none}
+@media(max-width:640px){.mini-disc{width:56px;height:56px;right:max(.8rem,env(safe-area-inset-right));bottom:max(.8rem,env(safe-area-inset-bottom))}.mini-disc .mini-state{width:22px;height:22px}.mini-disc .mini-state svg{width:11px;height:11px}}
+.mini-ring{fill:none;stroke:var(--pink);stroke-width:3;stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;transform-box:view-box}
+.mini-ring-bg{fill:none;stroke:rgba(255,253,249,.25);stroke-width:3}
+.mini-state{position:absolute;right:-4px;top:-4px;width:22px;height:22px;border-radius:50%;background:var(--paper);color:var(--wine);display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.mini-state svg{width:11px;height:11px}
+.mini-state .i-pause,.mini-disc.is-playing .mini-state .i-play{display:none}
+.mini-disc.is-playing .mini-state .i-pause{display:block}
+
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+@keyframes pulse{50%{opacity:.45}}
+@keyframes softpulse{50%{opacity:.72}}
+@keyframes wiggle{20%{transform:rotate(-12deg)}40%{transform:rotate(10deg)}60%{transform:rotate(-6deg)}80%{transform:rotate(4deg)}}
+@keyframes tick{from{transform:translateY(-6px);opacity:.3}to{transform:none;opacity:1}}
+@keyframes grow{from{transform:scale(.15) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(4deg)}65%{transform:rotate(-3deg)}}
+@keyframes stamp{from{opacity:0;transform:rotate(-12deg) scale(2.2)}to{opacity:.92;transform:rotate(-12deg) scale(1)}}
+@keyframes flicker{0%{transform:scale(1,1) rotate(-2deg)}100%{transform:scale(.9,1.08) rotate(2deg)}}
+@keyframes smoke{0%{opacity:.9;stroke-dashoffset:60;transform:translateY(0)}60%{opacity:.6;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0;transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes eq{from{height:4px}to{height:18px}}
+@keyframes breathe{50%{box-shadow:0 0 0 6px rgba(232,165,178,.25),0 8px 20px rgba(46,9,18,.35)}}
+
+@media(max-width:380px){.env-address{display:none}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  @page{size:A4;margin:16mm}
+  html,body{background:#fff!important}
+  body>*:not(main){display:none!important}
+  main>*:not(#lettre){display:none!important}
+  .mini-disc{display:none!important}
+  #lettre{background:#fff!important;padding:0!important}
+  #lettre .sec-head,.letter-actions,.tape,.letter-teddy{display:none!important}
+  .letter{box-shadow:none!important;transform:none!important;max-width:none;padding:0!important}
+  .reveal{opacity:1!important;transform:none!important}
+}
+</style>
+<noscript><style>#gate{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<!-- Pictos réutilisables -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="teddy" viewBox="0 0 100 110">
+    <circle cx="24" cy="22" r="14" fill="#B98A6A"/><circle cx="24" cy="22" r="7" fill="#E9C9AE"/>
+    <circle cx="76" cy="22" r="14" fill="#B98A6A"/><circle cx="76" cy="22" r="7" fill="#E9C9AE"/>
+    <ellipse cx="50" cy="86" rx="30" ry="22" fill="#C99B78"/>
+    <ellipse cx="22" cy="84" rx="9" ry="13" fill="#B98A6A" transform="rotate(25 22 84)"/>
+    <ellipse cx="78" cy="84" rx="9" ry="13" fill="#B98A6A" transform="rotate(-25 78 84)"/>
+    <ellipse cx="34" cy="104" rx="10" ry="6" fill="#B98A6A"/><ellipse cx="66" cy="104" rx="10" ry="6" fill="#B98A6A"/>
+    <ellipse cx="50" cy="90" rx="17" ry="13" fill="#EED6C0"/>
+    <circle cx="50" cy="44" r="30" fill="#C99B78"/>
+    <ellipse cx="50" cy="54" rx="13" ry="10" fill="#EED6C0"/>
+    <circle cx="39" cy="42" r="3.2" fill="#2B2627"/><circle cx="61" cy="42" r="3.2" fill="#2B2627"/>
+    <circle cx="40" cy="41" r="1" fill="#fff"/><circle cx="62" cy="41" r="1" fill="#fff"/>
+    <circle cx="32" cy="52" r="4" fill="#E8A5B2" opacity=".6"/><circle cx="68" cy="52" r="4" fill="#E8A5B2" opacity=".6"/>
+    <ellipse cx="50" cy="50" rx="4.5" ry="3.4" fill="#4A0E1E"/>
+    <path d="M50 53.5v3M50 56.5q-4 4-7 1M50 56.5q4 4 7 1" stroke="#4A0E1E" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M24 68q26 12 52 0l2 8q-28 12-56 0z" fill="#6B1D2F"/>
+    <path d="M60 74l10 22-9-2-6-16z" fill="#4A0E1E"/>
+    <path d="M34 73l2 5M46 76l1 5M58 76l-1 5" stroke="#E8A5B2" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-penguin" viewBox="0 0 120 120">
+    <ellipse cx="48" cy="110" rx="9" ry="4" fill="#E59A4C"/><ellipse cx="72" cy="110" rx="9" ry="4" fill="#E59A4C"/>
+    <path d="M30 60q-14 22 0 42q8-18 6-40z" fill="#2B2627"/><path d="M90 60q14 22 0 42q-8-18-6-40z" fill="#2B2627"/>
+    <ellipse cx="60" cy="66" rx="32" ry="42" fill="#2B2627"/>
+    <ellipse cx="60" cy="78" rx="22" ry="28" fill="#FFFDF9"/>
+    <circle cx="50" cy="44" r="9" fill="#FFFDF9"/><circle cx="70" cy="44" r="9" fill="#FFFDF9"/>
+    <circle cx="51" cy="45" r="3.2" fill="#2B2627"/><circle cx="69" cy="45" r="3.2" fill="#2B2627"/>
+    <circle cx="52" cy="44" r="1" fill="#fff"/><circle cx="70" cy="44" r="1" fill="#fff"/>
+    <path d="M54 52h12l-6 8z" fill="#E59A4C"/>
+    <circle cx="44" cy="54" r="3.5" fill="#E8A5B2" opacity=".85"/><circle cx="76" cy="54" r="3.5" fill="#E8A5B2" opacity=".85"/>
+    <path d="M36 62q24 10 48 0l1 8q-25 10-50 0z" fill="#6B1D2F"/><path d="M72 68l7 18-7-1-5-15z" fill="#4A0E1E"/>
+  </symbol>
+  <symbol id="i-camel" viewBox="0 0 120 120">
+    <path d="M42 80v28M52 80v28M80 80v28M90 80v28" stroke="#B4834F" stroke-width="7" stroke-linecap="round"/>
+    <path d="M97 66q9 6 5 18" stroke="#B4834F" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M32 82Q28 62 42 58Q50 34 63 55Q73 33 86 56Q100 58 98 82Q66 90 32 82Z" fill="#D4A373"/>
+    <path d="M40 66Q26 58 23 40L33 37Q36 53 46 60Z" fill="#D4A373"/>
+    <ellipse cx="22" cy="35" rx="13" ry="8.5" fill="#D4A373" transform="rotate(-12 22 35)"/>
+    <path d="M27 27l3-7 4 7z" fill="#B4834F"/>
+    <circle cx="20" cy="32" r="2" fill="#2B2627"/>
+    <path d="M17 29.5l-2-2M19.5 28.8l-1-2.4" stroke="#2B2627" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="11" cy="37" r="1.2" fill="#7A4E2A"/>
+    <path d="M51 57Q63 49 75 57L77 75Q63 80 49 75Z" fill="#E8A5B2"/>
+    <path d="M50 75Q63 80 77 75" stroke="#FFFDF9" stroke-width="2.5" stroke-dasharray="2 3" fill="none"/>
+  </symbol>
+  <symbol id="i-squirrel" viewBox="0 0 120 120">
+    <path d="M64 100C98 106 116 76 104 50C97 34 104 20 114 24C107 8 80 10 82 34C84 50 98 62 88 80C84 88 76 94 64 100Z" fill="#C47A45"/>
+    <path d="M90 30C92 44 104 58 96 78" stroke="#E0A273" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+    <ellipse cx="48" cy="104" rx="9" ry="4" fill="#B56B39"/><ellipse cx="64" cy="104" rx="9" ry="4" fill="#B56B39"/>
+    <ellipse cx="56" cy="82" rx="20" ry="22" fill="#D18B52"/>
+    <ellipse cx="50" cy="86" rx="11" ry="15" fill="#F2D3B3"/>
+    <path d="M50 40l5-13 5 14z" fill="#B56B39"/>
+    <circle cx="46" cy="53" r="16" fill="#D18B52"/>
+    <circle cx="40" cy="51" r="2.8" fill="#2B2627"/><circle cx="41" cy="50" r=".9" fill="#fff"/>
+    <circle cx="31" cy="56" r="2" fill="#4A0E1E"/>
+    <circle cx="44" cy="60" r="3.4" fill="#E8A5B2" opacity=".85"/>
+    <ellipse cx="40" cy="77" rx="6" ry="7.5" fill="#B5793F"/>
+    <path d="M33.5 74Q40 65 46.5 74Z" fill="#7A4E2A"/><path d="M40 67v-3" stroke="#7A4E2A" stroke-width="1.5"/>
+    <circle cx="45" cy="74" r="3.5" fill="#B56B39"/>
+  </symbol>
+  <symbol id="vinyl" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="99" fill="#1d1416"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".07">
+      <circle cx="100" cy="100" r="92"/><circle cx="100" cy="100" r="86"/><circle cx="100" cy="100" r="80" stroke-opacity=".12"/><circle cx="100" cy="100" r="74"/><circle cx="100" cy="100" r="68"/><circle cx="100" cy="100" r="62" stroke-opacity=".12"/><circle cx="100" cy="100" r="56"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="44"/>
+    </g>
+    <path d="M100 100L40 22A99 99 0 0 1 72 5Z" fill="#fff" opacity=".05"/>
+    <path d="M100 100L160 178A99 99 0 0 1 128 195Z" fill="#fff" opacity=".05"/>
+    <circle cx="100" cy="100" r="36" fill="#6B1D2F"/>
+    <circle cx="100" cy="100" r="31" fill="none" stroke="#E8A5B2" stroke-width=".8" stroke-dasharray="2 2.5"/>
+    <text x="100" y="94" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-weight="700" font-size="15" fill="#F4CDD5">N°21</text>
+    <text x="100" y="114" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="6" letter-spacing="1.6" fill="#E4CFAF">FACE A</text>
+    <circle cx="121" cy="84" r="3" fill="#E8A5B2"/>
+    <circle cx="100" cy="100" r="3.2" fill="#FAF6F2"/>
+  </symbol>
+  <symbol id="postmark" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="50" cy="50" r="37" fill="none" stroke="currentColor" stroke-width="1"/>
+    <text x="50" y="37" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="currentColor">DHAKA</text>
+    <text x="50" y="53" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="12" fill="currentColor">→</text>
+    <text x="50" y="67" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing=".6" fill="currentColor">BESANÇON</text>
+    <text x="50" y="79" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="7" fill="currentColor">22.12.26</text>
+  </symbol>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="toast" role="status" aria-live="polite"></div>
+<audio id="music" src="musique.mp3" loop preload="auto"></audio>
+
+<!-- ============ 0. ENVELOPPE ============ -->
+<section id="gate" class="init" aria-label="Enveloppe d’anniversaire pour Cassidy">
+  <div class="ruler" aria-hidden="true"></div>
+  <svg class="gate-flower a" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#F4CDD5" stroke-width="1.3"><path d="M100 100C40 25 20 85 100 100C35 120 65 175 100 100C125 180 180 150 100 100C180 70 150 20 100 100C90 20 45 35 100 100Z"/><circle cx="100" cy="100" r="12"/></g></svg>
+  <svg class="gate-flower b" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#E4CFAF" stroke-width="1.3"><path d="M100 100L92 30L100 22L108 30ZM100 100L160 66L170 70L166 80ZM100 100L162 140L162 150L152 150ZM100 100L108 170L100 178L92 170ZM100 100L38 140L38 150L48 150ZM100 100L40 66L30 70L34 80Z"/><circle cx="100" cy="100" r="6"/></g></svg>
+  <div class="gate-inner">
+    <p class="gate-kicker">Une petite surprise, emballée avec soin</p>
+    <div class="countdown" aria-live="off">
+      <div class="cd-label">À paraître le 22.12.2026</div>
+      <div class="cd-grid">
+        <div class="cd-cell"><span class="cd-num" id="cdD">00</span><span class="cd-unit">jours</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cdH">00</span><span class="cd-unit">heures</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cdM">00</span><span class="cd-unit">min</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cdS">00</span><span class="cd-unit">sec</span></div>
+      </div>
+      <div class="cd-tz">heure de Besançon</div>
+    </div>
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="env-letter" aria-hidden="true">
+        <div class="mini-mast">CASSIDY</div>
+        <div class="mini-issue">N°21 · Décembre 2026</div>
+        <div class="mini-rule"></div>
+        <div class="mini-title">Joyeux anniversaire</div>
+      </div>
+      <div class="env-flap"></div>
+      <div class="env-front"></div>
+      <div class="env-address" aria-hidden="true">Mlle Cassidy Fix<small>Besançon, France</small></div>
+      <svg class="env-postmark" viewBox="0 0 100 100" aria-hidden="true"><use href="#postmark"/></svg>
+      <button class="seal" id="seal" type="button" aria-label="Ouvrir l’enveloppe">
+        <span class="seal-half l" aria-hidden="true">22</span>
+        <span class="seal-half r" aria-hidden="true">22</span>
+        <span class="seal-lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+      </button>
+    </div>
+    <p class="gate-to">Pour Cassidy — 22.12.2026</p>
+    <p class="gate-prompt" id="gatePrompt">Touche le sceau pour ouvrir</p>
+    <p class="gate-sound">♪ Ce numéro s’ouvre en musique</p>
+  </div>
+</section>
+
+<main id="main">
+
+<!-- ============ 1. COUVERTURE ============ -->
+<header id="cover" tabindex="-1">
+  <div class="cover-top">
+    <span>N°21</span><span>Décembre 2026</span><span class="hide-sm">Édition spéciale anniversaire</span><span>Prix&nbsp;: inestimable</span>
+  </div>
+  <p class="masthead" aria-hidden="true">CASSIDY</p>
+  <div class="cover-grid">
+    <ul class="coverlines cl-left">
+      <li><a href="#carnet"><span class="cl-big">Solide, et fière de l’être</span><span class="cl-small">Enquête sur le mot qui la résume</span></a></li>
+      <li><a href="#atelier"><span class="cl-big">Pivoines &amp; lys</span><span class="cl-small">Le dossier floral de la saison</span></a></li>
+    </ul>
+    <div class="cover-art">
+      <svg id="coverSvg" viewBox="0 0 400 460" role="img" aria-label="Bouquet de pivoines roses et de lys rose et blanc">
+        <path d="M70 232Q200 168 330 232L312 238Q200 278 88 238Z" fill="#E6D2C1"/>
+        <g id="coverStems" fill="none" stroke="#5F7A52" stroke-width="3" stroke-linecap="round"></g>
+        <g id="coverFlowers"></g>
+        <path d="M88 238Q200 278 312 238L226 442Q200 452 174 442Z" fill="#F3E6DA" stroke="#C8A97E" stroke-width="1.5"/>
+        <path d="M88 238Q140 262 196 268L188 446Q180 448 174 442Z" fill="#E9D7C6"/>
+        <path d="M137 350Q200 364 263 350L268 364Q200 380 132 364Z" fill="#6B1D2F"/>
+        <path d="M200 360C180 336 158 344 168 362C174 372 190 366 200 360Z" fill="#8A2C43"/>
+        <path d="M200 360C220 336 242 344 232 362C226 372 210 366 200 360Z" fill="#8A2C43"/>
+        <path d="M196 364L182 408L192 402L200 368Z" fill="#4A0E1E"/><path d="M204 364L218 408L208 402L200 368Z" fill="#4A0E1E"/>
+        <circle cx="200" cy="361" r="6" fill="#E8A5B2"/>
+        <path d="M222 366q14 10 20 22" stroke="#C8A97E" stroke-width="1" fill="none"/>
+        <g transform="translate(232 386) rotate(14)"><rect width="50" height="28" rx="2" fill="#FFFDF9" stroke="#C8A97E"/><text x="25" y="19" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="14" fill="#6B1D2F">N°21</text></g>
+      </svg>
+      <div class="cover-teddy" aria-hidden="true"><svg viewBox="0 0 100 110"><use href="#teddy"/></svg><span class="bubble">le rédac’ chef<br>approuve ce numéro</span></div>
+    </div>
+    <ul class="coverlines cl-right">
+      <li><a href="#club"><span class="cl-big">Le Club du 22</span><span class="cl-small">Dhaka–Besançon&nbsp;: révélations exclusives</span></a></li>
+      <li><a href="#audit"><span class="cl-big">Pingouin, chameau, écureuil</span><span class="cl-small">L’audit qui fait trembler la rédaction</span></a></li>
+    </ul>
+  </div>
+  <div class="cover-head">
+    <div class="kick">Le numéro spécial</div>
+    <h1>Joyeux anniversaire, <em>Cassidy</em></h1>
+    <div class="cover-meta">21 ans · née un 22 · 22.12.2005</div>
+  </div>
+  <div class="cover-foot">
+    <div class="barcode" aria-hidden="true"><svg id="barcode" viewBox="0 0 90 34" preserveAspectRatio="none"></svg>2 212 2005 21</div>
+    <a class="scroll-cue" href="#carnet">Tourne la page ↓</a>
+  </div>
+</header>
+
+<!-- ============ 2. LE CARNET ============ -->
+<section id="carnet" class="sec mat-bg on-dark">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="folio"><span>Le carnet</span><span>p. 04</span></div>
+      <h2>Trois fiches <em>techniques.</em></h2>
+      <p class="lede">Extraites du carnet de croquis le plus stylé de Besançon. Touche une fiche pour la retourner.</p>
+    </div>
+    <div class="sheets reveal">
+      <div class="sheet-wrap"><span class="tape"></span>
+        <div class="flip sheet" role="button" tabindex="0" aria-pressed="false" aria-label="Fiche 01, la designer et chercheuse. Touche pour retourner.">
+          <div class="flip-inner">
+            <div class="face front">
+              <div class="sheet-top"><span>Fiche 01</span><span>Conception</span></div>
+              <svg class="draw" viewBox="0 0 240 150" aria-hidden="true">
+                <g fill="none" stroke="#3d3638" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="120" cy="46" r="34" stroke-dasharray="2 4" opacity=".35"/>
+                  <path d="M92 30L148 30L162 62L78 62Z"/>
+                  <path d="M120 62L120 118"/>
+                  <path d="M96 124Q120 114 144 124L144 128Q120 120 96 128Z"/>
+                  <path d="M108 74l-6 8M120 76v10M132 74l6 8" stroke="#C8A97E"/>
+                  <path d="M60 136H180" opacity=".35"/>
+                  <path d="M186 30V128M182 30h8M182 128h8"/>
+                  <path d="M50 44Q66 50 82 46M78 42l4 4-5 3" stroke="#6B1D2F"/>
+                </g>
+                <text x="8" y="40" class="anno">idée n°1</text>
+                <text x="194" y="84" class="anno">h. 42</text>
+                <text x="12" y="112" class="anno">détail ✓</text>
+              </svg>
+              <h3>La designer<br>&amp; chercheuse</h3>
+              <span class="hint">Touche pour retourner ↻</span>
+            </div>
+            <div class="face back">
+              <div class="sheet-top"><span>Fiche 01</span><span>Verdict</span></div>
+              <h3>L’œil qui voit tout.</h3>
+              <p>Tu remarques les détails que tout le monde rate. Tu dessines, tu questionnes, tu cherches, tu recommences — jusqu’à ce qu’une simple idée devienne un vrai objet. C’est rare, ce regard-là.</p>
+              <span class="sign">Brevet en attente ✎</span>
+              <span class="hint">↺ retourner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sheet-wrap"><span class="tape gold"></span>
+        <div class="flip sheet" role="button" tabindex="0" aria-pressed="false" aria-label="Fiche 02, l’icône de mode. Touche pour retourner.">
+          <div class="flip-inner">
+            <div class="face front">
+              <div class="sheet-top"><span>Fiche 02</span><span>Style</span></div>
+              <svg class="draw" viewBox="0 0 240 150" aria-hidden="true">
+                <g fill="none" stroke="#3d3638" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M120 26q0-9 7-9t6 7q0 6-13 11"/>
+                  <path d="M120 35L66 56H174Z"/>
+                  <path d="M104 56L96 70Q92 76 98 82L106 84L90 132Q120 142 150 132L134 84L142 82Q148 76 144 70L136 56Z" fill="#6B1D2F" fill-opacity=".85"/>
+                  <path d="M104 84Q120 90 136 84" stroke="#E8A5B2" stroke-width="2"/>
+                  <path d="M80 104Q87 106 93 103M89 99l4 4-5 3" stroke="#6B1D2F"/>
+                  <path d="M166 112Q156 110 148 108M152 104l-4 4 5 2" stroke="#6B1D2F"/>
+                </g>
+                <text x="6" y="92" class="anno">bordeaux,</text>
+                <text x="6" y="110" class="anno">évidemment</text>
+                <text x="168" y="120" class="anno">coupe</text>
+                <text x="168" y="138" class="anno">parfaite ✓</text>
+              </svg>
+              <h3>L’icône<br>de mode</h3>
+              <span class="hint">Touche pour retourner ↻</span>
+            </div>
+            <div class="face back">
+              <div class="sheet-top"><span>Fiche 02</span><span>Verdict</span></div>
+              <h3>Le style, version Cassidy.</h3>
+              <p>Des rayons de la boutique pour enfants à tes propres tenues, tu as ce petit truc en plus&nbsp;: chez toi, une tenue, c’est une décision, jamais un hasard. Le bordeaux peut en témoigner.</p>
+              <span class="sign">Validé par le service mode</span>
+              <span class="hint">↺ retourner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sheet-wrap"><span class="tape"></span>
+        <div class="flip sheet" role="button" tabindex="0" aria-pressed="false" aria-label="Fiche 03, solide. Touche pour retourner.">
+          <div class="flip-inner">
+            <div class="face front">
+              <div class="sheet-top"><span>Fiche 03</span><span>Structure</span></div>
+              <svg class="draw" viewBox="0 0 240 150" aria-hidden="true">
+                <g stroke="#3d3638" stroke-width="1.4" stroke-linejoin="round">
+                  <path d="M120 26L170 51L120 76L70 51Z" fill="#F4CDD5"/>
+                  <path d="M70 51L120 76V128L70 103Z" fill="#E8A5B2"/>
+                  <path d="M120 76L170 51V103L120 128Z" fill="#6B1D2F"/>
+                </g>
+                <text transform="translate(77 84) skewY(26.565)" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="1" fill="#4A0E1E">SOLIDE</text>
+                <path d="M180 51V103M176 51h8M176 103h8" stroke="#3d3638" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+                <text x="188" y="84" class="anno">∞</text>
+                <text x="8" y="24" class="anno">testée&nbsp;: 21 ans</text>
+                <text x="8" y="146" class="anno">résistance&nbsp;: max</text>
+              </svg>
+              <h3>Solide.</h3>
+              <span class="hint">Touche pour retourner ↻</span>
+            </div>
+            <div class="face back">
+              <div class="sheet-top"><span>Fiche 03</span><span>Verdict</span></div>
+              <h3>Testée, approuvée.</h3>
+              <p>Forte sans avoir besoin de le crier. Ancrée, résistante, fiable quand ça compte. Ton mot préféré est peut-être tout simplement ta plus belle qualité.</p>
+              <span class="sign">Garantie à vie</span>
+              <span class="hint">↺ retourner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. L'ATELIER FLORAL ============ -->
+<section id="atelier" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="folio"><span>L’atelier floral</span><span>p. 08</span></div>
+      <h2>Compose ton <em>bouquet.</em></h2>
+      <p class="lede">Des pivoines, des lys, un peu d’or. Aucune mauvaise combinaison — chaque tige cache un petit mot.</p>
+    </div>
+    <div class="atelier-grid reveal">
+      <div class="stage-card">
+        <svg id="stage" viewBox="0 0 400 420" role="group" aria-label="Vase et bouquet interactif">
+          <defs>
+            <linearGradient id="vaseGrad" x1="0" x2="1"><stop offset="0" stop-color="#E6D6C7"/><stop offset=".35" stop-color="#FFF8EF"/><stop offset="1" stop-color="#E2D0BF"/></linearGradient>
+          </defs>
+          <ellipse cx="200" cy="406" rx="130" ry="9" fill="#4A0E1E" opacity=".1"/>
+          <ellipse cx="200" cy="288" rx="52" ry="10" fill="#D8C6B4" stroke="#C8A97E" stroke-width="1.5"/>
+          <g id="stems"></g>
+          <path d="M148 288A52 10 0 0 0 252 288C258 318 270 345 256 378Q246 400 200 402Q154 400 144 378C130 345 142 318 148 288Z" fill="url(#vaseGrad)" stroke="#C8A97E" stroke-width="1.5"/>
+          <path d="M141 318Q200 330 259 318L261 332Q200 344 139 332Z" fill="#6B1D2F"/>
+          <path d="M200 330C186 316 172 322 178 334C182 342 194 336 200 330Z" fill="#8A2C43"/>
+          <path d="M200 330C214 316 228 322 222 334C218 342 206 336 200 330Z" fill="#8A2C43"/>
+          <path d="M197 333L188 362L195 358L200 336Z" fill="#4A0E1E"/><path d="M203 333L212 362L205 358L200 336Z" fill="#4A0E1E"/>
+          <circle cx="200" cy="331" r="4.5" fill="#E8A5B2"/>
+          <text x="200" y="386" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="12" fill="#6B1D2F" opacity=".75">Pour Cassidy</text>
+          <use href="#teddy" x="268" y="322" width="76" height="84"/>
+        </svg>
+        <div class="note-box" id="flowerNote" aria-live="polite"></div>
+      </div>
+      <div class="controls">
+        <div class="eyebrow">Le petit bar à fleurs</div>
+        <h3>Choisis tes tiges.</h3>
+        <p>Touche un bouton pour ajouter une fleur. Touche une fleur du vase pour relire son mot.</p>
+        <div class="flower-btns">
+          <button class="fbtn" type="button" data-add="peony"><svg class="ico" viewBox="-50 -50 100 100" data-ico="peony" aria-hidden="true"></svg>Pivoine rose</button>
+          <button class="fbtn" type="button" data-add="lily"><svg class="ico" viewBox="-50 -50 100 100" data-ico="lily" aria-hidden="true"></svg>Lys rose et blanc</button>
+          <button class="fbtn" type="button" data-add="bud"><svg class="ico" viewBox="-50 -50 100 100" data-ico="bud" aria-hidden="true"></svg>Bouton de rose</button>
+          <button class="fbtn" type="button" data-add="gold"><svg class="ico" viewBox="-50 -50 100 100" data-ico="gold" aria-hidden="true"></svg>Feuillage doré</button>
+        </div>
+        <div class="row">
+          <button class="btn solid" type="button" id="composeBtn">Compose-le pour moi</button>
+          <button class="btn" type="button" id="resetBtn">Recommencer</button>
+          <span class="count" id="stemCount">0 / 12 tiges</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. LE CLUB DU 22 ============ -->
+<section id="club" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="folio"><span>Le Club du 22</span><span>p. 12</span></div>
+      <h2>Deux villes, <em>un même chiffre.</em></h2>
+      <p class="lede">Décembre ou septembre, le chiffre ne change pas. Le Club du 22 compte deux membres, et sa présidente fête ses 21&nbsp;ans. Les inscriptions sont closes.</p>
+    </div>
+    <div class="club-grid reveal">
+      <svg class="club-postmark" viewBox="0 0 100 100" aria-hidden="true"><use href="#postmark"/></svg>
+      <div class="cal">
+        <div class="cal-top">Décembre</div>
+        <div class="cal-day">22<svg viewBox="0 0 200 140" preserveAspectRatio="none" aria-hidden="true"><path d="M100 18C48 14 14 40 20 76c6 38 60 52 104 46 44-6 66-34 58-62C174 30 132 16 92 22" fill="none" stroke="#6B1D2F" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" pathLength="1"/></svg></div>
+        <div class="cal-who">Cassidy</div>
+        <div class="cal-city">Besançon</div>
+      </div>
+      <div class="cal">
+        <div class="cal-top">Septembre</div>
+        <div class="cal-day">22<svg viewBox="0 0 200 140" preserveAspectRatio="none" aria-hidden="true"><path d="M100 18C48 14 14 40 20 76c6 38 60 52 104 46 44-6 66-34 58-62C174 30 132 16 92 22" fill="none" stroke="#6B1D2F" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" pathLength="1"/></svg></div>
+        <div class="cal-who">Sheikh</div>
+        <div class="cal-city">Dhaka</div>
+      </div>
+    </div>
+    <div class="next reveal">
+      <svg viewBox="0 0 100 110" aria-hidden="true"><use href="#teddy"/></svg>
+      <p><small>Compte à rebours officiel</small><span id="nextBday" aria-live="polite">—</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. AUDIT DES ANIMAUX TOTEMS ============ -->
+<section id="audit" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="folio"><span>Rapport n°22 · Classé confidentiel</span><span>p. 16</span></div>
+      <h2>Audit officiel des <em>animaux totems.</em></h2>
+      <p class="lede">Après une enquête approfondie (et totalement impartiale), la rédaction rend ses conclusions. Touche un écusson.</p>
+    </div>
+    <div class="patches reveal">
+      <div class="flip patch-card" role="button" tabindex="0" aria-pressed="false" aria-label="Le pingouin. Touche pour lire le verdict.">
+        <div class="flip-inner">
+          <div class="face front patch-face">
+            <div class="patch"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#i-penguin"/></svg></div>
+            <div class="patch-name">Pingouin</div>
+            <div class="patch-sub">Élégance polaire</div>
+            <span class="hint">Touche l’écusson ↻</span>
+          </div>
+          <div class="face back cert">
+            <div class="cert-top">République du Club du 22</div>
+            <h3>Certificat officiel</h3>
+            <div class="cert-animal">Animal totem n°1 — le pingouin</div>
+            <p>Toujours bien habillée, même par −20&nbsp;°C. Élégance naturelle, démarche assumée, fidèle à sa bande. Verdict&nbsp;: icône de mode certifiée.</p>
+            <div class="cert-foot"><span class="cert-sign"><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#teddy"/></svg>Signé&nbsp;:<br>le rédac’ chef</span><span class="stamp">Approuvé</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="flip patch-card" role="button" tabindex="0" aria-pressed="false" aria-label="Le chameau. Touche pour lire le verdict.">
+        <div class="flip-inner">
+          <div class="face front patch-face">
+            <div class="patch p-camel"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#i-camel"/></svg></div>
+            <div class="patch-name">Chameau</div>
+            <div class="patch-sub">Endurance légendaire</div>
+            <span class="hint">Touche l’écusson ↻</span>
+          </div>
+          <div class="face back cert">
+            <div class="cert-top">République du Club du 22</div>
+            <h3>Certificat officiel</h3>
+            <div class="cert-animal">Animal totem n°2 — le chameau</div>
+            <p>Traverse les journées les plus longues sans broncher (oui, même les samedis en boutique). Verdict&nbsp;: increvable, évidemment.</p>
+            <p class="cert-ps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C9 8 6 11 6 15a6 6 0 0 0 12 0c0-4-3-7-6-12z" fill="#8FB7D6"/><path d="M9.5 15.5a2.6 2.6 0 0 0 2.5 2.5" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>P.-S.&nbsp;: le chameau a une bosse de réserve, toi, non. Alors bois de l’eau, c’est un ordre du rédac’ chef&nbsp;!</p>
+            <div class="cert-foot"><span class="cert-sign"><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#teddy"/></svg>Signé&nbsp;:<br>le rédac’ chef</span><span class="stamp">Approuvé</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="flip patch-card" role="button" tabindex="0" aria-pressed="false" aria-label="L’écureuil. Touche pour lire le verdict.">
+        <div class="flip-inner">
+          <div class="face front patch-face">
+            <div class="patch p-squirrel"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#i-squirrel"/></svg></div>
+            <div class="patch-name">Écureuil</div>
+            <div class="patch-sub">Chaos créatif</div>
+            <span class="hint">Touche l’écusson ↻</span>
+          </div>
+          <div class="face back cert">
+            <div class="cert-top">République du Club du 22</div>
+            <h3>Certificat officiel</h3>
+            <div class="cert-animal">Animal totem n°3 — l’écureuil</div>
+            <p>Collectionne les idées comme d’autres les noisettes, en cache partout dans ses carnets et file à toute vitesse dès qu’une inspiration passe. Verdict&nbsp;: génie créatif, légèrement chaotique.</p>
+            <div class="cert-foot"><span class="cert-sign"><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#teddy"/></svg>Signé&nbsp;:<br>le rédac’ chef</span><span class="stamp">Approuvé</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. FAIS UN VŒU ============ -->
+<section id="voeu" class="sec on-dark">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="folio"><span>Le rituel</span><span>p. 20</span></div>
+      <h2>Fais un <em>vœu.</em></h2>
+      <p class="lede">Vingt et un ans, ça se fête. Prends une grande inspiration… et souffle.</p>
+    </div>
+    <div class="cake-wrap reveal">
+      <svg id="cake" viewBox="0 0 400 340" role="img" aria-label="Gâteau d’anniversaire avec trois bougies allumées">
+        <defs><radialGradient id="glow"><stop offset="0" stop-color="#FFD58A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD58A" stop-opacity="0"/></radialGradient></defs>
+        <ellipse cx="200" cy="314" rx="168" ry="18" fill="#EFE4DA" stroke="#C8A97E" stroke-width="1.5"/>
+        <path d="M70 212V292A130 20 0 0 0 330 292V212Z" fill="#F6E3E0" stroke="#C8A97E" stroke-width="1.2"/>
+        <ellipse cx="200" cy="212" rx="130" ry="22" fill="#6B1D2F"/>
+        <path d="M70 212A130 22 0 0 0 330 212V224C322 236 312 238 304 231C296 248 282 248 278 236C268 243 256 244 248 238C240 255 224 254 220 242C208 248 194 248 186 242C178 257 162 256 158 240C148 246 134 244 126 237C118 251 102 248 98 235C90 240 78 236 70 226Z" fill="#6B1D2F"/>
+        <text x="200" y="296" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-weight="700" font-size="32" fill="#E8A5B2">21</text>
+        <path d="M122 150V196A78 14 0 0 0 278 196V150Z" fill="#F6E3E0" stroke="#C8A97E" stroke-width="1.2"/>
+        <ellipse cx="200" cy="150" rx="78" ry="14" fill="#F9ECEA" stroke="#C8A97E" stroke-width="1.2"/>
+        <g id="pearls" fill="#E8A5B2"></g>
+        <g id="candles"></g>
+        <g id="toppers"></g>
+      </svg>
+      <div class="cake-actions">
+        <button class="btn pink" type="button" id="blowBtn">Souffle les bougies</button>
+        <button class="btn light" type="button" id="micBtn">Souffle dans ton micro</button>
+      </div>
+      <p class="mic-status" id="micStatus" aria-live="polite"></p>
+      <div class="wish" id="wishNote" aria-live="polite">
+        <strong>Vœu envoyé ✦</strong>
+        Que tes 21&nbsp;ans soient remplis de projets qui prennent vie, de tenues parfaites, de pivoines fraîches et de gens qui voient à quel point tu comptes. Et que tout ce que tu viens de souhaiter arrive — en mieux.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6b. LA BANDE-SON ============ -->
+<section id="bandeson" class="sec mat-bg on-dark">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="folio"><span>La bande-son</span><span>p. 22</span></div>
+      <h2>Face <em>A.</em></h2>
+      <p class="lede">Le refrain qui tourne en boucle à la rédaction. Touche le disque pour faire une pause, retouche-le pour relancer. Et en face&nbsp;B, tes cinq chansons préférées de tous les temps.</p>
+    </div>
+    <div class="deck-grid reveal" id="deckArea">
+      <button class="deck" id="deck" type="button" aria-label="Platine : lire la musique">
+        <svg viewBox="0 0 400 320" aria-hidden="true">
+          <rect width="400" height="320" rx="18" fill="#4A0E1E"/>
+          <rect x="6" y="6" width="388" height="308" rx="14" fill="none" stroke="#C8A97E" stroke-opacity=".45"/>
+          <circle cx="165" cy="160" r="140" fill="#2E0912"/>
+          <circle cx="165" cy="160" r="140" fill="none" stroke="#C8A97E" stroke-opacity=".35"/>
+          <g class="spin" style="transform-origin:165px 160px"><use href="#vinyl" x="33" y="28" width="264" height="264"/></g>
+          <circle cx="165" cy="160" r="4" fill="#C8A97E"/>
+          <circle cx="355" cy="50" r="22" fill="#3a0b17" stroke="#C8A97E" stroke-opacity=".5"/>
+          <g class="arm">
+            <rect x="347" y="14" width="16" height="20" rx="3" fill="#C8A97E"/>
+            <path d="M355 50L355 262" stroke="#E4CFAF" stroke-width="5" stroke-linecap="round"/>
+            <path d="M355 262L349 274" stroke="#E4CFAF" stroke-width="5" stroke-linecap="round"/>
+            <rect x="338" y="270" width="18" height="12" rx="2" fill="#C8A97E" transform="rotate(-25 347 276)"/>
+            <circle cx="355" cy="50" r="10" fill="#C8A97E"/><circle cx="355" cy="50" r="4" fill="#4A0E1E"/>
+          </g>
+          <circle class="deck-led" cx="30" cy="292" r="5"/>
+          <text x="44" y="296" font-family="DM Sans, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5" fill="#E4CFAF" opacity=".75">33 TOURS</text>
+          <text x="376" y="300" text-anchor="end" font-family="Caveat, cursive" font-size="17" font-weight="600" fill="#E8A5B2">Club du 22</text>
+        </svg>
+      </button>
+      <div class="track">
+        <span class="tape"></span>
+        <span class="eyebrow">Face A · Piste bonus</span>
+        <h3>In Your Eyes</h3>
+        <p class="track-artist">The Weeknd feat. Doja Cat — le refrain</p>
+        <div class="track-bar"><span id="tCur">0:00</span><input type="range" id="seek" min="0" max="40" step="0.1" value="0" aria-label="Position dans le morceau"><span id="tDur">0:40</span></div>
+        <div class="track-row">
+          <button class="play-btn" id="playBtn" type="button" aria-label="Lire la musique">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
+          </button>
+          <span class="hint" id="trackHint">Touche le disque ↻</span>
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </div>
+        <a class="playlist-link" id="playlistLink" href="https://www.youtube.com/playlist?list=PLLCmEZn5_Otw" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9v6l5-3z" fill="#FFFDF9"/></svg>
+          <span><b>Face B — tes 5 préférées</b><small>De Phil Collins à Kalash · la playlist sur YouTube ↗</small></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. LA LETTRE ============ -->
+<section id="lettre" class="sec">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="folio"><span>Le mot de la fin</span><span>p. 24</span></div>
+      <h2>Une lettre <em>pour toi.</em></h2>
+    </div>
+    <article class="letter reveal">
+      <span class="tape l"></span><span class="tape gold r"></span>
+      <p class="letter-date">Dhaka, le 22 décembre 2026</p>
+      <p class="letter-greet">Chère Cassidy,</p>
+      <p>Joyeux 21<sup>e</sup> anniversaire&nbsp;! J’aurais adoré t’offrir un vrai bouquet de pivoines roses, mais entre Dhaka et Besançon, il y a à peu près 7&nbsp;700&nbsp;km… alors je t’ai fabriqué ça à la place, page après page.</p>
+      <p>C’est drôle comme deux personnes qui ne se sont jamais retrouvées dans la même pièce peuvent quand même devenir de vrais amis. Parler avec toi fait partie de ces petites choses qui rendent mes journées meilleures. Tu es créative, stylée, curieuse de tout et — comme tu le dis toi-même — <em>solide</em>. Et c’est vrai&nbsp;: tu l’es.</p>
+      <p>J’espère que tes 21&nbsp;ans seront l’année où tes idées sortiront du carnet pour devenir de vrais objets. Continue de t’habiller comme si chaque jour était un shooting, de collectionner les idées comme un écureuil, et d’avancer comme un chameau quand les journées sont longues. Et les jours plus difficiles, souviens-toi à quel point tu es forte.</p>
+      <p>Joyeux anniversaire, Cassidy.</p>
+      <div class="sign-row">
+        <p class="letter-sign">— Sheikh</p>
+        <svg class="letter-teddy" viewBox="0 0 100 110" aria-hidden="true"><use href="#teddy"/></svg>
+      </div>
+      <div class="letter-foot">Fin du Numéro&nbsp;21. Rendez-vous au prochain numéro — le&nbsp;22, évidemment.</div>
+    </article>
+    <div class="letter-actions">
+      <button class="btn solid" type="button" id="printBtn">Garder cette lettre</button>
+      <small>Imprime-la ou enregistre-la en PDF.</small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <button class="btn light" type="button" id="replayBtn">↺ Revoir l’ouverture</button><br>
+  Fait à Dhaka, avec beaucoup de bordeaux et encore plus de cœur<br>
+  Pour Cassidy · 22.12.2026
+</footer>
+
+<button class="mini-disc" id="miniDisc" type="button" aria-label="Lire la musique" aria-pressed="false" hidden>
+  <svg viewBox="0 0 64 64" aria-hidden="true">
+    <circle class="mini-ring-bg" cx="32" cy="32" r="30"/>
+    <circle class="mini-ring" id="miniRing" cx="32" cy="32" r="30" pathLength="100" stroke-dasharray="0 100"/>
+    <g class="spin" style="transform-origin:32px 32px"><use href="#vinyl" x="4" y="4" width="56" height="56"/></g>
+  </svg>
+  <span class="mini-state" aria-hidden="true">
+    <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1"/><rect x="13.5" y="5" width="4.5" height="14" rx="1"/></svg>
+  </span>
+</button>
+
+<script>
+(() => {
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const NS = 'http://www.w3.org/2000/svg';
+const NB = '\u00A0';
+const reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+
+/* ================= HEURE DE PARIS ================= */
+const TZ = 'Europe/Paris';
+let dtf = null;
+try { dtf = new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: false }); } catch (e) {}
+function paris(ts) {
+  if (!dtf) { const d = new Date(ts + 36e5); return { y: d.getUTCFullYear(), mo: d.getUTCMonth() + 1, d: d.getUTCDate(), h: d.getUTCHours(), mi: d.getUTCMinutes(), s: d.getUTCSeconds() }; }
+  const o = {}; dtf.formatToParts(new Date(ts)).forEach(p => { o[p.type] = p.value; });
+  return { y: +o.year, mo: +o.month, d: +o.day, h: (+o.hour) % 24, mi: +o.minute, s: +o.second };
+}
+function parisToUTC(y, mo, d, h, mi, s) {
+  const want = Date.UTC(y, mo - 1, d, h || 0, mi || 0, s || 0);
+  let ts = want - 36e5;
+  for (let i = 0; i < 3; i++) {
+    const p = paris(ts);
+    const got = Date.UTC(p.y, p.mo - 1, p.d, p.h, p.mi, p.s);
+    if (got === want) break;
+    ts += want - got;
+  }
+  return ts;
+}
+let offset = 0;
+try {
+  const qs = new URLSearchParams(location.search), q = qs.get('date');
+  if (q && qs.get('k') === 'r7q2x9') {
+    const m = q.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?)?$/);
+    if (m) offset = parisToUTC(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0)) - Date.now();
+  }
+} catch (e) {}
+const now = () => Date.now() + offset;
+const UNLOCK = parisToUTC(2026, 12, 22, 0, 0, 0);
+
+/* ================= TOAST ================= */
+let toastT;
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+/* ================= PÉTALES & CONFETTIS ================= */
+const cv = $('#fx'), ctx = cv.getContext('2d');
+let W = 0, H = 0, P = [], raf = 0;
+function sizeCanvas() {
+  const d = Math.min(window.devicePixelRatio || 1, 2);
+  W = window.innerWidth; H = window.innerHeight;
+  cv.width = Math.round(W * d); cv.height = Math.round(H * d);
+  ctx.setTransform(d, 0, 0, d, 0, 0);
+}
+sizeCanvas(); window.addEventListener('resize', sizeCanvas);
+const PCOL = ['#E8A5B2', '#F4CDD5', '#D98A9C', '#FFFDF9', '#E9C6E0'], GCOL = ['#C8A97E', '#E4CFAF', '#F3E2C0'];
+function addP(o) { if (P.length < 240) P.push(o); }
+function petals(n) {
+  if (reduce) return;
+  for (let i = 0; i < n; i++) {
+    const g = Math.random() < .22;
+    addP({ x: Math.random() * W, y: -20 - Math.random() * H * .5, vx: (Math.random() - .5) * .8, vy: 1 + Math.random() * 1.4, r: Math.random() * 6.28, vr: (Math.random() - .5) * .06, f: Math.random() * 6.28, vf: .04 + Math.random() * .06, s: g ? 1.6 + Math.random() * 1.8 : 6 + Math.random() * 6, c: g ? pick(GCOL) : pick(PCOL), g, life: 1, decay: 0, grav: .012 });
+  }
+  runFx();
+}
+function burst(x, y, n, mode) {
+  if (reduce) return;
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * 6.28, sp = 2 + Math.random() * 5;
+    const g = mode === 'gold' ? true : mode === 'petal' ? false : Math.random() < .4;
+    addP({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 2.5, r: Math.random() * 6.28, vr: (Math.random() - .5) * .2, f: Math.random() * 6.28, vf: .08 + Math.random() * .08, s: g ? 1.6 + Math.random() * 2.2 : 5 + Math.random() * 5, c: g ? pick(GCOL) : pick(PCOL), g, life: 1, decay: .012 + Math.random() * .01, grav: .12 });
+  }
+  runFx();
+}
+function burstAt(el, n, mode) {
+  if (!el) return;
+  const b = el.getBoundingClientRect();
+  burst(b.left + b.width / 2, b.top + b.height / 2, n, mode);
+}
+function runFx() { if (!raf) raf = requestAnimationFrame(stepFx); }
+function stepFx() {
+  ctx.clearRect(0, 0, W, H);
+  for (let i = P.length - 1; i >= 0; i--) {
+    const p = P[i];
+    p.vy += p.grav;
+    if (!p.decay) { p.vy = Math.min(p.vy, 2.4); p.vx += Math.sin(p.f) * .03; } else { p.vx *= .985; }
+    p.x += p.vx; p.y += p.vy; p.r += p.vr; p.f += p.vf; p.life -= p.decay;
+    if (p.life <= 0 || p.y > H + 30) { P.splice(i, 1); continue; }
+    ctx.save();
+    ctx.globalAlpha = Math.min(1, p.life);
+    ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c;
+    ctx.beginPath();
+    if (p.g) { ctx.arc(0, 0, p.s, 0, 6.283); }
+    else { ctx.scale(1, Math.abs(Math.cos(p.f)) * .7 + .3); ctx.ellipse(0, 0, p.s, p.s * .6, 0, 0, 6.283); }
+    ctx.fill(); ctx.restore();
+  }
+  if (P.length) raf = requestAnimationFrame(stepFx);
+  else { raf = 0; ctx.clearRect(0, 0, W, H); }
+}
+
+/* ================= FLEURS (SVG) ================= */
+const PET = 'M0 0C-14 -6 -17 -24 -7 -31Q-4 -29 -2 -33Q0 -30 2 -33Q4 -29 7 -31C17 -24 14 -6 0 0Z';
+function peonySVG() {
+  let s = '';
+  const rings = [[9, 1.25, '#E39BAC', '#C77E92', 0], [8, 1.02, '#EBAFBC', '#CF8C9E', 22], [7, .78, '#F2C3CD', '#D99AAB', 8], [6, .52, '#F7D6DD', '#DFA7B5', 30]];
+  rings.forEach(([n, k, f, st, off]) => {
+    for (let i = 0; i < n; i++) s += '<path d="' + PET + '" fill="' + f + '" stroke="' + st + '" stroke-width="' + (.8 / k).toFixed(2) + '" transform="rotate(' + (off + i * 360 / n).toFixed(1) + ') scale(' + k + ')"/>';
+  });
+  return s + '<circle r="5.5" fill="#E8A5B2" stroke="#C77E92" stroke-width=".7"/><path d="M-3 -1q3-4 6 0M-2 2q2-3 4 0" stroke="#C77E92" stroke-width=".8" fill="none"/>';
+}
+function lilySVG() {
+  let s = '';
+  for (let i = 0; i < 6; i++) {
+    const k = i % 2 ? .9 : 1;
+    s += '<g transform="rotate(' + (i * 60) + ') scale(' + k + ')"><path d="M0 0C-10 -12 -9 -34 0 -48C9 -34 10 -12 0 0Z" fill="#FFFDF9" stroke="#E2A3B1" stroke-width="1"/><path d="M0 -3C-4 -14 -3 -28 0 -38C3 -28 4 -14 0 -3Z" fill="#E8A5B2" opacity=".75"/><circle cx="-2.5" cy="-16" r=".9" fill="#B65C74"/><circle cx="2.2" cy="-21" r=".9" fill="#B65C74"/><circle cx="-1.6" cy="-25" r=".8" fill="#B65C74"/></g>';
+  }
+  for (let i = 0; i < 6; i++) s += '<g transform="rotate(' + (i * 60 + 30) + ')"><path d="M0 0L0 -21" stroke="#B9C07A" stroke-width="1"/><ellipse cy="-22" rx="1.6" ry="3.4" fill="#9A5B3F"/></g>';
+  return s + '<circle r="3.2" fill="#D6DCA0"/>';
+}
+function budSVG() {
+  return '<path d="M0 4C-12 -2 -12 -22 0 -32C12 -22 12 -2 0 4Z" fill="#D98A9C" stroke="#B9687D" stroke-width=".8"/><path d="M0 2C-6 -6 -5 -20 0 -27C5 -20 6 -6 0 2Z" fill="#F0B9C5"/><path d="M-3 -10q3 -6 6 0" stroke="#B9687D" stroke-width=".8" fill="none"/><path d="M0 10C-6 4 -10 -2 -9 -7L0 -1 9 -7C10 -2 6 4 0 10Z" fill="#6F8B5E"/>';
+}
+function goldSVG() {
+  let s = '<path d="M0 30C1 10 1 -18 0 -44" stroke="#B89466" stroke-width="2" fill="none" stroke-linecap="round"/>';
+  const L = [[20, -1], [8, 1], [-4, -1], [-16, 1], [-28, -1]], cols = ['#C8A97E', '#E4CFAF', '#B8955F'];
+  L.forEach(([y, side], i) => { s += '<ellipse cx="' + (side * 9) + '" cy="' + y + '" rx="10" ry="4.2" transform="rotate(' + (side * -32) + ' ' + (side * 9) + ' ' + y + ')" fill="' + cols[i % 3] + '" stroke="#A88553" stroke-width=".6"/>'; });
+  return s + '<ellipse cx="0" cy="-46" rx="3.8" ry="8" fill="#E4CFAF" stroke="#A88553" stroke-width=".6"/>';
+}
+const HEADS = { peony: peonySVG(), lily: lilySVG(), bud: budSVG(), gold: goldSVG() };
+$$('[data-ico]').forEach(svg => { svg.innerHTML = HEADS[svg.dataset.ico]; });
+
+/* Bouquet de couverture */
+(function coverBouquet() {
+  const F = [['gold', 96, 178, -38, 1.25], ['gold', 304, 172, 38, 1.25], ['bud', 84, 236, -34, 1], ['bud', 316, 236, 34, 1], ['bud', 200, 46, 0, .95], ['lily', 132, 124, -16, .95], ['lily', 272, 120, 18, .92], ['peony', 152, 200, -8, 1.3], ['peony', 252, 200, 10, 1.3], ['lily', 204, 222, 4, .78], ['peony', 200, 116, 0, 1.55]];
+  let st = '', fl = '';
+  F.forEach(([t, x, y, r, k]) => {
+    st += '<path d="M200 330Q' + ((200 + x) / 2) + ' ' + ((330 + y) / 2 + 20) + ' ' + x + ' ' + y + '"/>';
+    fl += '<g transform="translate(' + x + ' ' + y + ') rotate(' + r + ') scale(' + k + ')">' + HEADS[t] + '</g>';
+  });
+  $('#coverStems').innerHTML = st; $('#coverFlowers').innerHTML = fl;
+})();
+
+/* Code-barres */
+(function barcode() {
+  const seq = '2212200521'; let x = 0, s = '';
+  for (let i = 0; i < 30; i++) {
+    const w = 1 + ((+seq[i % seq.length] + i) % 3);
+    if (i % 2 === 0) s += '<rect x="' + x + '" y="0" width="' + w + '" height="34" fill="#2B2627"/>';
+    x += w + 1;
+  }
+  const b = $('#barcode'); b.setAttribute('viewBox', '0 0 ' + x + ' 34'); b.innerHTML = s;
+})();
+
+/* ================= ENVELOPPE & COMPTE À REBOURS ================= */
+const gate = $('#gate'), env = $('#envelope'), seal = $('#seal'), main = $('#main');
+let unlocked = false, opened = false, opening = false, cdTimer = null;
+const cdEls = { d: $('#cdD'), h: $('#cdH'), m: $('#cdM'), s: $('#cdS') }, lastCd = {};
+function setLockedUI() {
+  gate.classList.toggle('is-locked', !unlocked);
+  $('#gatePrompt').textContent = unlocked ? 'Touche le sceau pour ouvrir' : 'Le sceau s’ouvrira le 22 décembre';
+  seal.setAttribute('aria-label', unlocked ? 'Ouvrir l’enveloppe' : 'Enveloppe scellée jusqu’au 22 décembre');
+}
+function setNum(k, v) {
+  const s = String(v).padStart(2, '0');
+  if (lastCd[k] === s) return;
+  lastCd[k] = s;
+  const el = cdEls[k]; el.textContent = s;
+  el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick');
+}
+function tick() {
+  const diff = UNLOCK - now();
+  if (diff <= 0) {
+    stopCd(); unlocked = true; setLockedUI();
+    if (!opened) { toast('C’est l’heure' + NB + '! Joyeux anniversaire, Cassidy' + NB + '!'); petals(70); }
+    return;
+  }
+  const t = Math.floor(diff / 1000);
+  setNum('d', Math.floor(t / 86400)); setNum('h', Math.floor((t % 86400) / 3600));
+  setNum('m', Math.floor((t % 3600) / 60)); setNum('s', t % 60);
+}
+function startCd() { stopCd(); tick(); if (!unlocked) cdTimer = setInterval(tick, 250); }
+function stopCd() { clearInterval(cdTimer); cdTimer = null; }
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) stopCd();
+  else if (!unlocked && !opened) startCd();
+});
+function lockPage() { document.body.classList.add('locked'); main.inert = true; main.setAttribute('aria-hidden', 'true'); }
+function unlockPage() { document.body.classList.remove('locked'); main.inert = false; main.removeAttribute('aria-hidden'); }
+function initGate() {
+  unlocked = now() >= UNLOCK;
+  setLockedUI();
+  if (!unlocked) startCd();
+  lockPage();
+  requestAnimationFrame(() => requestAnimationFrame(() => gate.classList.remove('init')));
+}
+seal.addEventListener('click', () => {
+  if (!unlocked) {
+    seal.classList.remove('wiggle'); void seal.offsetWidth; seal.classList.add('wiggle');
+    toast('Patience… ton numéro sort le 22' + NB + '!');
+    return;
+  }
+  if (opening || opened) return;
+  opening = true;
+  env.classList.add('opening'); gate.classList.add('opening-now');
+  startMusic();
+  burstAt(seal, 26, 'gold');
+  setTimeout(() => {
+    gate.classList.add('gone');
+    unlockPage();
+    opened = true; opening = false;
+    window.scrollTo(0, 0);
+    try { $('#cover').focus({ preventScroll: true }); } catch (e) {}
+    petals(70);
+    updateNext();
+    showMini();
+  }, 1700);
+});
+
+/* ================= MUSIQUE ================= */
+const audio = $('#music'), mini = $('#miniDisc'), deckArea = $('#deckArea'), bandeson = $('#bandeson');
+const deckBtn = $('#deck'), playBtn = $('#playBtn'), seek = $('#seek'), tCur = $('#tCur'), tDur = $('#tDur'), miniRing = $('#miniRing'), trackHint = $('#trackHint');
+const VOL = .55;
+let audioBroken = false, seeking = false, fadeRaf = 0, pausedForMic = false;
+const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+function musicBroken() {
+  audioBroken = true; mini.hidden = true; bandeson.hidden = true;
+}
+audio.addEventListener('error', musicBroken);
+if (audio.error || audio.networkState === 3) musicBroken();
+function syncUI() {
+  const on = !audio.paused;
+  [deckArea, mini].forEach(el => el.classList.toggle('is-playing', on));
+  const lbl = on ? 'Mettre la musique en pause' : 'Lire la musique';
+  mini.setAttribute('aria-label', lbl); mini.setAttribute('aria-pressed', on ? 'true' : 'false');
+  playBtn.setAttribute('aria-label', lbl);
+  deckBtn.setAttribute('aria-label', 'Platine' + NB + ': ' + lbl.toLowerCase());
+  trackHint.textContent = on ? 'Ça tourne ♪' : 'Touche le disque ↻';
+}
+function syncTime() {
+  const d = isFinite(audio.duration) ? audio.duration : 0, t = audio.currentTime || 0;
+  if (d) { seek.max = d.toFixed(1); tDur.textContent = fmt(d); }
+  if (!seeking) seek.value = t.toFixed(1);
+  tCur.textContent = fmt(t);
+  miniRing.setAttribute('stroke-dasharray', (d ? (t / d) * 100 : 0).toFixed(2) + ' 100');
+}
+['play', 'playing', 'pause', 'ended'].forEach(ev => audio.addEventListener(ev, syncUI));
+['timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(ev => audio.addEventListener(ev, syncTime));
+function fadeIn() {
+  clearInterval(fadeRaf);
+  try { audio.volume = 0; } catch (e) { return; }
+  const t0 = Date.now();
+  fadeRaf = setInterval(() => {
+    let k = Math.min(1, (Date.now() - t0) / 1500);
+    try { audio.volume = VOL * k; } catch (e) { k = 1; }
+    if (k >= 1) clearInterval(fadeRaf);
+  }, 50);
+}
+function playMusic(fade) {
+  if (audioBroken || audio.error) return Promise.resolve(false);
+  if (fade) fadeIn(); else { try { audio.volume = VOL; } catch (e) {} }
+  const p = audio.play();
+  return (p && p.then) ? p.then(() => true).catch(() => { syncUI(); return false; }) : Promise.resolve(true);
+}
+function toggleMusic() {
+  pausedForMic = false;
+  if (audio.paused) playMusic(false); else audio.pause();
+}
+function startMusic() { playMusic(true); }
+function showMini() { if (audio.error || audio.networkState === 3) musicBroken(); if (!audioBroken) mini.hidden = false; syncUI(); syncTime(); }
+mini.addEventListener('click', toggleMusic);
+deckBtn.addEventListener('click', toggleMusic);
+playBtn.addEventListener('click', toggleMusic);
+$('#playlistLink').addEventListener('click', () => { pausedForMic = false; audio.pause(); });
+seek.addEventListener('input', () => { seeking = true; tCur.textContent = fmt(+seek.value); });
+seek.addEventListener('change', () => { try { audio.currentTime = +seek.value; } catch (e) {} seeking = false; syncTime(); });
+syncUI(); syncTime();
+/* Le mini-disque s’efface quand la grande platine ou le pied de page sont visibles */
+if ('IntersectionObserver' in window) {
+  const seen = new Set();
+  const mo = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+    mini.classList.toggle('away', seen.size > 0);
+  }, { threshold: .15 });
+  [deckArea, $('.foot'), $('.letter-actions')].forEach(el => el && mo.observe(el));
+}
+
+/* ================= APPARITIONS AU DÉFILEMENT ================= */
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+  $$('.reveal').forEach(el => io.observe(el));
+} else { $$('.reveal').forEach(el => el.classList.add('in')); }
+
+/* ================= CARTES À RETOURNER ================= */
+$$('.flip').forEach(c => {
+  const flip = () => {
+    const on = c.classList.toggle('flipped');
+    c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (on && c.classList.contains('patch-card')) burstAt(c, 18, 'gold');
+  };
+  c.addEventListener('click', flip);
+  c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+});
+
+/* ================= ATELIER FLORAL ================= */
+const SLOTS = [{ x: 200, y: 78, r: 0, k: 1.05 }, { x: 146, y: 108, r: -14, k: 1 }, { x: 254, y: 108, r: 14, k: 1 }, { x: 200, y: 134, r: 4, k: 1 }, { x: 106, y: 160, r: -24, k: .95 }, { x: 294, y: 160, r: 24, k: .95 }, { x: 160, y: 164, r: -8, k: .95 }, { x: 240, y: 164, r: 8, k: .95 }, { x: 124, y: 214, r: -30, k: .9 }, { x: 276, y: 214, r: 30, k: .9 }, { x: 176, y: 214, r: -6, k: .9 }, { x: 224, y: 214, r: 6, k: .9 }];
+const TYPEK = { peony: 1, lily: .78, bud: .95, gold: 1 };
+const LABEL = { peony: 'Pivoine rose', lily: 'Lys rose et blanc', bud: 'Bouton de rose', gold: 'Feuillage doré' };
+const NOTES = {
+  peony: '« La pivoine, ta préférée' + NB + ': généreuse, pleine, impossible à ignorer. Un peu comme toi quand tu entres dans une pièce. »',
+  lily: '« Le lys rose et blanc' + NB + ': élégant, lumineux, avec juste ce qu’il faut de caractère. »',
+  bud: '« Un bouton pas encore éclos, pour toutes les idées de ton carnet qui attendent leur tour. 21' + NB + 'ans, c’est le moment. »',
+  gold: '« Un feuillage doré, parce que chaque beau projet mérite une finition impeccable. »'
+};
+const INITIAL = '« Touche une fleur du vase pour lire son petit mot. »';
+const FULL = '« Voilà, un bouquet entier rien que pour toi. Pivoines, lys et une touche d’or' + NB + ': ta palette, évidemment. »';
+const PRESET = ['gold', 'peony', 'lily', 'peony', 'lily', 'bud', 'peony', 'gold', 'bud', 'lily', 'peony', 'bud'];
+const stemsG = $('#stems'), noteBox = $('#flowerNote');
+let count = 0, vaseTimers = [];
+const setNote = t => { noteBox.textContent = t; noteBox.classList.remove('pop'); void noteBox.offsetWidth; noteBox.classList.add('pop'); };
+const updCount = () => { $('#stemCount').textContent = count + ' / ' + SLOTS.length + ' tiges'; };
+function stemMarkup(type, s) {
+  const bx = 200 + (s.x - 200) * .22, by = 300;
+  const cx = bx + (s.x - bx) * .1, cy = by - (by - s.y) * .5;
+  const d = 'M' + bx.toFixed(1) + ' ' + by + ' Q' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ' ' + s.x + ' ' + s.y;
+  const t = .55, px = (1 - t) * (1 - t) * bx + 2 * (1 - t) * t * cx + t * t * s.x, py = (1 - t) * (1 - t) * by + 2 * (1 - t) * t * cy + t * t * s.y;
+  const leaf = type === 'gold' ? '' : '<path d="M0 0C6 -8 18 -8 24 0C18 6 6 6 0 0Z" fill="#7C9A6A" transform="translate(' + px.toFixed(1) + ' ' + py.toFixed(1) + ') rotate(' + (s.x < 200 ? 200 : -20) + ')"/>';
+  const stroke = type === 'gold' ? '#B89466' : '#5F7A52';
+  return { bx, by, html: '<path d="' + d + '" fill="none" stroke="' + stroke + '" stroke-width="2.6" stroke-linecap="round"/>' + leaf + '<g transform="translate(' + s.x + ' ' + s.y + ') rotate(' + s.r + ') scale(' + (s.k * TYPEK[type]).toFixed(2) + ')">' + HEADS[type] + '</g>' };
+}
+function addStem(type, quiet) {
+  if (count >= SLOTS.length) { if (!quiet) setNote('« Le vase est plein' + NB + '! Elle est superbe, ta composition. »'); return false; }
+  const s = SLOTS[count++], m = stemMarkup(type, s);
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('class', 'stem'); g.setAttribute('role', 'button'); g.setAttribute('tabindex', '0');
+  g.setAttribute('aria-label', LABEL[type] + ' — lire le petit mot');
+  g.style.transformOrigin = m.bx + 'px ' + m.by + 'px';
+  g.innerHTML = m.html;
+  g.addEventListener('animationend', e => {
+    if (e.animationName === 'grow') g.classList.add('grown');
+    else if (e.animationName === 'sway') g.classList.remove('sway');
+  });
+  const act = () => {
+    g.classList.add('grown'); g.classList.remove('sway'); void g.getBoundingClientRect(); g.classList.add('sway');
+    setNote(NOTES[type]); burstAt(g.lastElementChild, 10, 'petal');
+  };
+  g.addEventListener('click', act);
+  g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
+  stemsG.appendChild(g); updCount();
+  if (!quiet) setNote(NOTES[type]);
+  return true;
+}
+function clearVase() { vaseTimers.forEach(clearTimeout); vaseTimers = []; stemsG.textContent = ''; count = 0; updCount(); }
+function initVase() { clearVase(); ['peony', 'lily', 'gold'].forEach(t => addStem(t, true)); setNote(INITIAL); }
+$$('[data-add]').forEach(b => b.addEventListener('click', () => {
+  if (addStem(b.dataset.add)) burstAt(b, 8, 'gold');
+}));
+$('#composeBtn').addEventListener('click', () => {
+  clearVase(); setNote('« Composition en cours… »');
+  PRESET.forEach((t, i) => vaseTimers.push(setTimeout(() => {
+    addStem(t, true);
+    if (i === PRESET.length - 1) { setNote(FULL); burstAt($('#stage'), 40, 'mix'); }
+  }, i * 130)));
+});
+$('#resetBtn').addEventListener('click', () => { clearVase(); setNote('« Vase vide, page blanche. À toi de jouer. »'); });
+initVase();
+
+/* ================= CLUB DU 22 ================= */
+function updateNext() {
+  const p = paris(now()), el = $('#nextBday');
+  if (p.mo === 12 && p.d === 22) { el.textContent = 'C’est aujourd’hui' + NB + '! Joyeux anniversaire, Cassidy' + NB + '!'; return; }
+  const ny = (p.mo < 12 || (p.mo === 12 && p.d < 22)) ? p.y : p.y + 1;
+  const days = Math.round((Date.UTC(ny, 11, 22) - Date.UTC(p.y, p.mo - 1, p.d)) / 864e5);
+  const age = ny - 2005;
+  const when = days === 1 ? 'demain' : 'dans ' + days + NB + 'jours';
+  el.textContent = age === 22
+    ? 'Prochain anniversaire ' + when + NB + ': 22' + NB + 'ans, un 22. Le Club n’a jamais été aussi officiel.'
+    : 'Prochain anniversaire ' + when + ' — tes ' + age + NB + 'ans.';
+}
+updateNext(); setInterval(updateNext, 60000);
+
+/* ================= GÂTEAU ================= */
+(function buildCake() {
+  let pearls = '';
+  for (let x = 128; x <= 272; x += 12) {
+    const y = 196 + 14 * Math.sqrt(Math.max(0, 1 - Math.pow((x - 200) / 78, 2)));
+    pearls += '<circle cx="' + x + '" cy="' + y.toFixed(1) + '" r="3.2"/>';
+  }
+  $('#pearls').innerHTML = pearls;
+  const C = [{ x: 160, top: 106 }, { x: 200, top: 96 }, { x: 240, top: 106 }];
+  $('#candles').innerHTML = C.map((c, i) => {
+    const x = c.x, t = c.top;
+    return '<g class="candle" data-i="' + i + '">' +
+      '<rect x="' + (x - 5) + '" y="' + t + '" width="10" height="' + (150 - t) + '" rx="2" fill="#FFFDF9" stroke="#C8A97E" stroke-width="1"/>' +
+      '<path d="M' + (x - 5) + ' ' + (t + 10) + 'l10 -5M' + (x - 5) + ' ' + (t + 22) + 'l10 -5M' + (x - 5) + ' ' + (t + 34) + 'l10 -5" stroke="#E8A5B2" stroke-width="2"/>' +
+      '<path d="M' + x + ' ' + t + 'v-6" stroke="#3a2a2a" stroke-width="1.4"/>' +
+      '<g class="flame"><circle cx="' + x + '" cy="' + (t - 18) + '" r="22" fill="url(#glow)"/><g class="fire">' +
+      '<path d="M' + x + ' ' + (t - 4) + 'C' + (x - 8) + ' ' + (t - 10) + ' ' + (x - 7) + ' ' + (t - 22) + ' ' + x + ' ' + (t - 32) + 'C' + (x + 7) + ' ' + (t - 22) + ' ' + (x + 8) + ' ' + (t - 10) + ' ' + x + ' ' + (t - 4) + 'Z" fill="#F6B860"/>' +
+      '<path d="M' + x + ' ' + (t - 6) + 'C' + (x - 4) + ' ' + (t - 10) + ' ' + (x - 3) + ' ' + (t - 17) + ' ' + x + ' ' + (t - 22) + 'C' + (x + 3) + ' ' + (t - 17) + ' ' + (x + 4) + ' ' + (t - 10) + ' ' + x + ' ' + (t - 6) + 'Z" fill="#FFF1C9"/>' +
+      '</g></g>' +
+      '<path class="smoke" d="M' + x + ' ' + (t - 8) + 'c-7 -8 6 -14 0 -22s6 -14 0 -22" fill="none" stroke="#d8cbc6" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<circle cx="' + x + '" cy="' + (t - 16) + '" r="22" fill="transparent"/>' +
+      '</g>';
+  }).join('');
+  $('#toppers').innerHTML = '<g transform="translate(150 156) scale(.34)">' + HEADS.peony + '</g><g transform="translate(254 158) scale(.3)">' + HEADS.peony + '</g><g transform="translate(202 166) scale(.26)">' + HEADS.bud + '</g>';
+})();
+const candleEls = $$('.candle'), blowBtn = $('#blowBtn'), micBtn = $('#micBtn'), micStatus = $('#micStatus'), wishNote = $('#wishNote');
+let out = [false, false, false], wished = false, cakeTimers = [], mic = null;
+const setMic = t => { micStatus.textContent = t; };
+function blow(i) {
+  if (out[i]) return;
+  out[i] = true; candleEls[i].classList.add('out');
+  if (out.every(Boolean)) wish();
+}
+function wish() {
+  if (wished) return;
+  wished = true; stopMic(); setMic('');
+  wishNote.classList.add('show');
+  blowBtn.textContent = 'Rallume les bougies';
+  setTimeout(() => { burstAt($('#cake'), 80, 'mix'); petals(40); }, 250);
+}
+function relight() {
+  cakeTimers.forEach(clearTimeout); cakeTimers = [];
+  out = [false, false, false]; wished = false;
+  candleEls.forEach(c => c.classList.remove('out'));
+  wishNote.classList.remove('show');
+  blowBtn.textContent = 'Souffle les bougies';
+  setMic('');
+}
+candleEls.forEach((c, i) => c.addEventListener('click', () => blow(i)));
+blowBtn.addEventListener('click', () => {
+  if (wished) { relight(); return; }
+  out.forEach((o, i) => { if (!o) cakeTimers.push(setTimeout(() => blow(i), i * 180)); });
+});
+function stopMic() {
+  if (!mic) { if (pausedForMic) { pausedForMic = false; setTimeout(() => playMusic(true), 400); } return; }
+  cancelAnimationFrame(mic.raf); clearTimeout(mic.timer);
+  try { mic.stream.getTracks().forEach(t => t.stop()); } catch (e) {}
+  try { mic.ac.close(); } catch (e) {}
+  mic = null; micBtn.classList.remove('live');
+  if (pausedForMic) { pausedForMic = false; setTimeout(() => playMusic(true), 400); }
+}
+micBtn.addEventListener('click', async () => {
+  if (wished) { setMic('Les bougies sont déjà éteintes' + NB + '!'); return; }
+  if (mic) return;
+  if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) { setMic('Pas de micro ici — touche les flammes, ça marche aussi.'); return; }
+  setMic('Autorise le micro, puis souffle…');
+  if (!audio.paused) { audio.pause(); pausedForMic = true; }
+  let stream = null, ac = null;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    ac = new AC();
+    const resumed = ac.resume ? ac.resume().catch(() => {}) : null;
+    stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+    await resumed;
+    if (ac.state === 'suspended') { try { await ac.resume(); } catch (er) {} }
+    const an = ac.createAnalyser(); an.fftSize = 1024;
+    ac.createMediaStreamSource(stream).connect(an);
+    const buf = new Uint8Array(an.fftSize);
+    mic = { stream, ac, raf: 0, timer: 0 };
+    micBtn.classList.add('live');
+    setMic('Je t’écoute… souffle fort' + NB + '!');
+    // Seuil adaptatif : on mesure le bruit de la pièce pendant ~0,4 s, puis un souffle normal suffit.
+    let hot = 0, cool = 0, n = 0, floorSum = 0, th = .05;
+    const loop = () => {
+      if (!mic) return;
+      an.getByteTimeDomainData(buf);
+      let sum = 0;
+      for (let i = 0; i < buf.length; i++) { const v = (buf[i] - 128) / 128; sum += v * v; }
+      const rms = Math.sqrt(sum / buf.length);
+      if (n < 24) {
+        n++; floorSum += rms;
+        if (n === 24) th = Math.min(.09, Math.max(.035, (floorSum / 24) * 3));
+      } else {
+        if (cool > 0) cool--;
+        hot = rms > th ? hot + 1 : Math.max(0, hot - 1);
+        if (hot > 3 && cool === 0) { const i = out.indexOf(false); if (i > -1) blow(i); hot = 0; cool = 8; }
+      }
+      if (mic) mic.raf = requestAnimationFrame(loop);
+    };
+    loop();
+    mic.timer = setTimeout(() => { if (mic && !wished) { stopMic(); setMic('Je n’ai rien entendu… réessaie, ou touche les flammes.'); } }, 20000);
+  } catch (e) {
+    if (stream) { try { stream.getTracks().forEach(t => t.stop()); } catch (er) {} }
+    if (ac && !mic) { try { ac.close(); } catch (er) {} }
+    stopMic();
+    setMic('Pas de micro' + NB + '? Pas grave — touche les flammes.');
+  }
+});
+
+/* ================= LETTRE ================= */
+/* Garde la position de lecture : l’impression ne doit pas renvoyer en haut de la page */
+let printY = null;
+const savePrintY = () => { if (printY === null) printY = window.scrollY; };
+const restorePrintY = () => {
+  if (printY === null) return;
+  const y = printY;
+  [0, 120, 400, 900].forEach(t => setTimeout(() => window.scrollTo({ top: y, behavior: 'instant' }), t));
+  setTimeout(() => { printY = null; }, 950);
+};
+window.addEventListener('beforeprint', savePrintY);
+window.addEventListener('afterprint', restorePrintY);
+$('#printBtn').addEventListener('click', () => {
+  savePrintY();
+  window.addEventListener('focus', restorePrintY, { once: true });
+  window.print();
+  restorePrintY();
+});
+
+/* ================= REVOIR L'OUVERTURE ================= */
+$('#replayBtn').addEventListener('click', () => {
+  pausedForMic = false; stopMic(); relight();
+  $$('.flip.flipped').forEach(c => { c.classList.remove('flipped'); c.setAttribute('aria-pressed', 'false'); });
+  initVase();
+  pausedForMic = false; clearInterval(fadeRaf);
+  audio.pause(); try { audio.currentTime = 0; } catch (e) {}
+  mini.hidden = true; syncUI(); syncTime();
+  P.length = 0;
+  env.classList.remove('opening'); gate.classList.remove('opening-now');
+  opened = false; opening = false;
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  lockPage();
+  gate.classList.remove('gone');
+  gate.scrollTop = 0;
+  unlocked = now() >= UNLOCK;
+  setLockedUI();
+  if (!unlocked) startCd();
+  setTimeout(() => { try { seal.focus({ preventScroll: true }); } catch (e) { seal.focus(); } }, 60);
+});
+
+initGate();
+})();
+</script>
+</body>
+</html>
