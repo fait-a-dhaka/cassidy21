@@ -87,8 +87,6 @@ a{color:inherit}
 .env-address{position:absolute;left:7%;bottom:7%;z-index:5;text-align:left;font:600 clamp(.95rem,3.4vw,1.2rem)/1.1 var(--hand);color:#f2cdd3;opacity:.9;pointer-events:none}
 .env-address small{display:block;font-size:.85em;opacity:.8}
 .env-postmark{position:absolute;right:5%;bottom:7%;width:clamp(58px,16vw,76px);z-index:5;transform:rotate(-14deg);opacity:.8;pointer-events:none;color:#f2cdd3}
-#gate{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-button,.flip,.candle,.stem{touch-action:manipulation}
 .seal{position:absolute;left:50%;top:60%;width:84px;height:84px;margin:-42px 0 0 -42px;z-index:6;border:0;padding:0;background:none;border-radius:50%;filter:drop-shadow(0 4px 8px rgba(0,0,0,.45));transition:transform .3s var(--ease)}
 .seal::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.5px solid rgba(244,205,213,.75);animation:ring 2.2s ease-out infinite}
 .is-locked .seal::before,.opening .seal::before{display:none}
@@ -194,8 +192,8 @@ button,.flip,.candle,.stem{touch-action:manipulation}
 .flip-inner{position:relative;width:100%;height:100%;transition:transform .8s var(--ease);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
 .flip.flipped .flip-inner{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden}
-.face.front{transform:rotateY(0deg) translateZ(1px);-webkit-transform:rotateY(0deg) translateZ(1px)}
-.face.back{transform:rotateY(180deg) translateZ(1px);-webkit-transform:rotateY(180deg) translateZ(1px)}
+.face.front{transform:rotateY(0deg)}
+.face.back{transform:rotateY(180deg)}
 .sheet{height:430px}
 .sheet .face{box-shadow:0 14px 30px rgba(0,0,0,.28);padding:1.4rem 1.3rem 1.2rem;display:flex;flex-direction:column}
 .sheet .front{background-color:var(--paper);color:var(--ink);background-image:linear-gradient(rgba(107,29,47,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(107,29,47,.06) 1px,transparent 1px);background-size:16px 16px}
@@ -530,7 +528,7 @@ button,.flip,.candle,.stem{touch-action:manipulation}
       </div>
       <div class="env-flap"></div>
       <div class="env-front"></div>
-      <div class="env-address" aria-hidden="true">Mme Cassidy Fix<small>Besançon, France</small></div>
+      <div class="env-address" aria-hidden="true">Mlle Cassidy Fix<small>Besançon, France</small></div>
       <svg class="env-postmark" viewBox="0 0 100 100" aria-hidden="true"><use href="#postmark"/></svg>
       <button class="seal" id="seal" type="button" aria-label="Ouvrir l’enveloppe">
         <span class="seal-half l" aria-hidden="true">22</span>
@@ -941,7 +939,7 @@ button,.flip,.candle,.stem{touch-action:manipulation}
       <p class="letter-date">Dhaka, le 22 décembre 2026</p>
       <p class="letter-greet">Chère Cassidy,</p>
       <p>Joyeux 21<sup>e</sup> anniversaire&nbsp;! J’aurais adoré t’offrir un vrai bouquet de pivoines roses, mais entre Dhaka et Besançon, il y a à peu près 7&nbsp;700&nbsp;km… alors je t’ai fabriqué ça à la place, page après page.</p>
-      <p>C’est drôle comme deux personnes qui ne se sont jamais retrouvées dans la même pièce peuvent quand même devenir de vrais amis. Parler avec toi fait partie de ces petites choses qui rendent mes journées meilleures. Tu es créative, stylée, curieuse de tout et — comme tu le dis toi-même — <em>solide</em>. Et c’est vrai&nbsp;: tu l’es.</p>
+      <p>C’est drôle&nbsp;: on n’a jamais été dans la même pièce, et tu arrives quand même à prendre pas mal de place dans ma tête. Parler avec toi fait partie de ces petites choses qui rendent mes journées meilleures. Tu es créative, stylée, curieuse de tout et — comme tu le dis toi-même — <em>solide</em>. Et c’est vrai&nbsp;: tu l’es.</p>
       <p>J’espère que tes 21&nbsp;ans seront l’année où tes idées sortiront du carnet pour devenir de vrais objets. Continue de t’habiller comme si chaque jour était un shooting, de collectionner les idées comme un écureuil, et d’avancer comme un chameau quand les journées sont longues. Et les jours plus difficiles, souviens-toi à quel point tu es forte.</p>
       <p>Joyeux anniversaire, Cassidy.</p>
       <div class="sign-row">
@@ -1207,19 +1205,8 @@ const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60
 function musicBroken() {
   audioBroken = true; mini.hidden = true; bandeson.hidden = true;
 }
-/* On ne cache le lecteur que si le fichier manque vraiment (404), jamais sur une erreur passagère */
-let missCheck = false;
-function checkMissing() {
-  if (audioBroken || missCheck || !(audio.error && audio.error.code === 4)) return;
-  if (!window.fetch || location.protocol === 'file:') return;
-  missCheck = true;
-  fetch('musique.mp3', { method: 'HEAD', cache: 'no-store' })
-    .then(r => { if (!r.ok) musicBroken(); })
-    .catch(() => {})
-    .then(() => { missCheck = false; });
-}
-audio.addEventListener('error', () => { syncUI(); checkMissing(); });
-checkMissing();
+audio.addEventListener('error', musicBroken);
+if (audio.error || audio.networkState === 3) musicBroken();
 function syncUI() {
   const on = !audio.paused;
   [deckArea, mini].forEach(el => el.classList.toggle('is-playing', on));
@@ -1249,57 +1236,21 @@ function fadeIn() {
   }, 50);
 }
 function playMusic(fade) {
-  if (audioBroken) return Promise.resolve(false);
-  if (audio.error) { try { audio.load(); } catch (e) {} } // erreur passagère : on recharge et on réessaie
-  if (fade) fadeIn(); else { clearInterval(fadeRaf); try { audio.volume = VOL; } catch (e) {} }
-  let p;
-  try { p = audio.play(); } catch (e) { syncUI(); return Promise.resolve(false); }
+  if (audioBroken || audio.error) return Promise.resolve(false);
+  if (fade) fadeIn(); else { try { audio.volume = VOL; } catch (e) {} }
+  const p = audio.play();
   return (p && p.then) ? p.then(() => true).catch(() => { syncUI(); return false; }) : Promise.resolve(true);
 }
 function toggleMusic() {
-  pausedForMic = false; pausedForHidden = false;
-  if (audio.paused) {
-    // le micro entendrait la musique et soufflerait les bougies tout seul
-    if (mic) { stopMic(); setMic(''); }
-    playMusic(false);
-  } else audio.pause();
+  pausedForMic = false;
+  if (audio.paused) playMusic(false); else audio.pause();
 }
-/* Musique en pause quand on quitte la page (autre appli, écran verrouillé), reprise au retour */
-let pausedForHidden = false;
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden) {
-    if (opened && !audio.paused) { pausedForHidden = true; audio.pause(); }
-  } else if (pausedForHidden) {
-    pausedForHidden = false;
-    if (opened && audio.paused && !mic) playMusic(true);
-  }
-});
-/* Si le navigateur bloque le premier lancement, le prochain toucher sur la page relance la musique */
-let retryArmed = false;
-function armRetry() {
-  if (retryArmed) return;
-  retryArmed = true;
-  const go = e => {
-    if (!opened) return;
-    document.removeEventListener('click', go, true); retryArmed = false;
-    const t = e.target;
-    if (t && t.closest && t.closest('#miniDisc,#deck,#playBtn,#micBtn,#playlistLink,#replayBtn')) return; // ces boutons gèrent la musique eux-mêmes
-    if (audio.paused && !pausedForMic && opened) playMusic(true);
-  };
-  document.addEventListener('click', go, true);
-}
-function startMusic() {
-  playMusic(true).then(ok => {
-    if (ok || audioBroken) return;
-    armRetry();
-    setTimeout(() => { if (audio.paused && !audioBroken) toast('Touche l’écran pour lancer la musique ♪'); }, 1900);
-  });
-}
-function showMini() { checkMissing(); if (!audioBroken) mini.hidden = false; syncUI(); syncTime(); }
+function startMusic() { playMusic(true); }
+function showMini() { if (audio.error || audio.networkState === 3) musicBroken(); if (!audioBroken) mini.hidden = false; syncUI(); syncTime(); }
 mini.addEventListener('click', toggleMusic);
 deckBtn.addEventListener('click', toggleMusic);
 playBtn.addEventListener('click', toggleMusic);
-$('#playlistLink').addEventListener('click', () => { pausedForMic = false; pausedForHidden = false; audio.pause(); });
+$('#playlistLink').addEventListener('click', () => { pausedForMic = false; audio.pause(); });
 seek.addEventListener('input', () => { seeking = true; tCur.textContent = fmt(+seek.value); });
 seek.addEventListener('change', () => { try { audio.currentTime = +seek.value; } catch (e) {} seeking = false; syncTime(); });
 syncUI(); syncTime();
@@ -1383,7 +1334,6 @@ function addStem(type, quiet) {
 function clearVase() { vaseTimers.forEach(clearTimeout); vaseTimers = []; stemsG.textContent = ''; count = 0; updCount(); }
 function initVase() { clearVase(); ['peony', 'lily', 'gold'].forEach(t => addStem(t, true)); setNote(INITIAL); }
 $$('[data-add]').forEach(b => b.addEventListener('click', () => {
-  if (vaseTimers.length) { vaseTimers.forEach(clearTimeout); vaseTimers = []; } // arrête une composition auto en cours
   if (addStem(b.dataset.add)) burstAt(b, 8, 'gold');
 }));
 $('#composeBtn').addEventListener('click', () => {
@@ -1543,7 +1493,7 @@ $('#replayBtn').addEventListener('click', () => {
   pausedForMic = false; stopMic(); relight();
   $$('.flip.flipped').forEach(c => { c.classList.remove('flipped'); c.setAttribute('aria-pressed', 'false'); });
   initVase();
-  pausedForMic = false; pausedForHidden = false; clearInterval(fadeRaf);
+  pausedForMic = false; clearInterval(fadeRaf);
   audio.pause(); try { audio.currentTime = 0; } catch (e) {}
   mini.hidden = true; syncUI(); syncTime();
   P.length = 0;
